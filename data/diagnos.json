@@ -1,18 +1,18 @@
 {
-  "kord": "2026-11-28T15:30:04.245Z",
+  "kord": "2026-11-29T15:32:25.608Z",
   "prisfallExempel": [
     {
       "id": "43bviBy0ya",
       "pricing": {
-        "amount": 130,
+        "amount": 110,
         "currency": "SEK"
       },
       "priceDrop_SE": {
         "oldPrice": {
-          "amount": 16000,
+          "amount": 13000,
           "currency": "SEK"
         },
-        "showUntil": 1795250882770
+        "showUntil": 1796030572027
       }
     },
     {
@@ -48,7 +48,7 @@
     "storlekstext": [
       [
         "PANTS-INCH-33",
-        21184
+        20972
       ]
     ],
     "byxlangd": [
@@ -78,7 +78,7 @@
       ],
       [
         "30",
-        1913
+        1882
       ],
       [
         "31",
@@ -86,7 +86,7 @@
       ],
       [
         "32",
-        7473
+        7394
       ],
       [
         "33",
@@ -94,7 +94,7 @@
       ],
       [
         "34",
-        4630
+        4576
       ],
       [
         "35",
@@ -102,7 +102,7 @@
       ],
       [
         "36",
-        462
+        454
       ],
       [
         "38",
@@ -148,7 +148,7 @@
       ],
       [
         "68",
-        84
+        83
       ],
       [
         "69",
@@ -156,7 +156,7 @@
       ],
       [
         "70",
-        170
+        167
       ],
       [
         "71",
@@ -164,71 +164,71 @@
       ],
       [
         "72",
-        228
+        225
       ],
       [
         "73",
-        292
+        289
       ],
       [
         "74",
-        383
+        372
       ],
       [
         "75",
-        566
+        559
       ],
       [
         "76",
-        624
+        609
       ],
       [
         "77",
-        672
+        661
       ],
       [
         "78",
-        855
+        842
       ],
       [
         "79",
-        638
+        633
       ],
       [
         "80",
-        1409
+        1385
       ],
       [
         "81",
-        828
+        815
       ],
       [
         "82",
-        1029
+        1021
       ],
       [
         "83",
-        722
+        714
       ],
       [
         "84",
-        752
+        747
       ],
       [
         "85",
-        709
+        702
       ],
       [
         "86",
-        569
+        561
       ],
       [
         "87",
-        393
+        389
       ],
       [
         "88",
-        349
+        346
       ],
       [
         "89",
@@ -236,7 +236,7 @@
       ],
       [
         "90",
-        170
+        165
       ],
       [
         "91",
@@ -244,7 +244,7 @@
       ],
       [
         "92",
-        58
+        55
       ],
       [
         "93",
@@ -349,6 +349,68 @@
         }
       },
       {
+        "id": "ddHNGtqal7",
+        "metadata": {
+          "size": "PANTS-INCH-33",
+          "pantsLength": "32",
+          "season": [
+            "Höst",
+            "Vinter"
+          ],
+          "color": [
+            "Brun"
+          ],
+          "fabric": "Manchester",
+          "material": [
+            "Bomull",
+            "Elastan"
+          ],
+          "brand": "GANT",
+          "demography": "Man",
+          "pattern": "Enfärgat",
+          "countryOfOrigin": "TR",
+          "type": "Manchesterbyxor",
+          "condition": "Mycket bra",
+          "measurement": {
+            "waistInCm": 84
+          },
+          "details": [
+            "Knappar",
+            "Fickor",
+            "Dragkedjestängning"
+          ]
+        }
+      },
+      {
+        "id": "a2KJCdyJPP",
+        "metadata": {
+          "size": "PANTS-INCH-33",
+          "pantsLength": "34",
+          "color": [
+            "Blå"
+          ],
+          "fabric": "Denim",
+          "material": [
+            "Bomull"
+          ],
+          "brand": "Levi Strauss & Co",
+          "model": "501",
+          "demography": "Man",
+          "pattern": "Enfärgat",
+          "type": "Jeans",
+          "condition": "Mycket bra",
+          "productCode": "X12945PC",
+          "measurement": {
+            "waistInCm": 84,
+            "innerLegLengthInCm": 80
+          },
+          "details": [
+            "Knappar",
+            "Fickor"
+          ]
+        }
+      },
+      {
         "id": "7wU5W6u0Su",
         "metadata": {
           "size": "PANTS-INCH-33",
@@ -373,71 +435,6 @@
           "measurement": {
             "waistInCm": 84,
             "innerLegLengthInCm": 78
-          },
-          "details": [
-            "Knappar",
-            "Fickor"
-          ]
-        }
-      },
-      {
-        "id": "NdRnIEQBQd",
-        "metadata": {
-          "size": "PANTS-INCH-33",
-          "pantsLength": "32",
-          "color": [
-            "Blå"
-          ],
-          "fabric": "Denim",
-          "material": [
-            "Bomull",
-            "Elastan"
-          ],
-          "brand": "Replay",
-          "model": "983.000.619 450",
-          "demography": "Man",
-          "pattern": "Enfärgat",
-          "countryOfOrigin": "TN",
-          "type": "Jeans",
-          "condition": "Mycket bra",
-          "productCode": "PF 1123412",
-          "measurement": {
-            "waistInCm": 86,
-            "innerLegLengthInCm": 84
-          },
-          "details": [
-            "Fickor"
-          ]
-        }
-      },
-      {
-        "id": "ihs72CBCDY",
-        "metadata": {
-          "size": "PANTS-INCH-33",
-          "defects": [
-            {
-              "type": "Lite smutsig",
-              "location": "Sida",
-              "id": "5283088118",
-              "category": "Tecken på användning"
-            }
-          ],
-          "color": [
-            "Blå"
-          ],
-          "fabric": "Denim",
-          "material": [
-            "Bomull"
-          ],
-          "brand": "True Religion",
-          "demography": "Man",
-          "pattern": "Enfärgat",
-          "countryOfOrigin": "US",
-          "type": "Jeans",
-          "condition": "Mycket bra",
-          "measurement": {
-            "waistInCm": 84,
-            "innerLegLengthInCm": 88
           },
           "details": [
             "Knappar",
