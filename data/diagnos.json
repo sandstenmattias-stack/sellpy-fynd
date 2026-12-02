@@ -1,5 +1,5 @@
 {
-  "kord": "2026-11-30T19:10:51.523Z",
+  "kord": "2026-12-02T02:26:39.145Z",
   "prisfallExempel": [
     {
       "id": "43bviBy0ya",
@@ -18,15 +18,15 @@
     {
       "id": "RMuxHhZiou",
       "pricing": {
-        "amount": 55,
+        "amount": 50,
         "currency": "SEK"
       },
       "priceDrop_SE": {
         "oldPrice": {
-          "amount": 6000,
+          "amount": 5500,
           "currency": "SEK"
         },
-        "showUntil": 1795540558297
+        "showUntil": 1796234198632
       }
     },
     {
@@ -48,7 +48,7 @@
     "storlekstext": [
       [
         "PANTS-INCH-33",
-        20938
+        20911
       ]
     ],
     "byxlangd": [
@@ -58,7 +58,7 @@
       ],
       [
         "25",
-        2
+        1
       ],
       [
         "26",
@@ -70,7 +70,7 @@
       ],
       [
         "28",
-        20
+        21
       ],
       [
         "29",
@@ -78,7 +78,7 @@
       ],
       [
         "30",
-        1880
+        1874
       ],
       [
         "31",
@@ -86,7 +86,7 @@
       ],
       [
         "32",
-        7377
+        7368
       ],
       [
         "33",
@@ -94,7 +94,7 @@
       ],
       [
         "34",
-        4570
+        4568
       ],
       [
         "35",
@@ -102,11 +102,11 @@
       ],
       [
         "36",
-        452
+        447
       ],
       [
         "38",
-        7
+        6
       ],
       [
         "40",
@@ -116,11 +116,11 @@
     "innerbenCm": [
       [
         "45",
-        6
+        5
       ],
       [
         "61",
-        9
+        8
       ],
       [
         "62",
@@ -148,95 +148,95 @@
       ],
       [
         "68",
-        82
+        85
       ],
       [
         "69",
-        53
+        54
       ],
       [
         "70",
-        164
+        168
       ],
       [
         "71",
-        169
+        166
       ],
       [
         "72",
-        226
+        228
       ],
       [
         "73",
-        291
+        287
       ],
       [
         "74",
-        376
+        383
       ],
       [
         "75",
-        552
+        550
       ],
       [
         "76",
-        607
+        605
       ],
       [
         "77",
-        656
+        648
       ],
       [
         "78",
-        836
+        833
       ],
       [
         "79",
-        640
+        636
       ],
       [
         "80",
-        1380
+        1384
       ],
       [
         "81",
-        815
+        803
       ],
       [
         "82",
-        1019
+        1025
       ],
       [
         "83",
-        714
+        710
       ],
       [
         "84",
-        747
+        746
       ],
       [
         "85",
-        709
+        712
       ],
       [
         "86",
-        561
+        552
       ],
       [
         "87",
-        382
+        374
       ],
       [
         "88",
-        346
+        351
       ],
       [
         "89",
-        165
+        166
       ],
       [
         "90",
-        168
+        170
       ],
       [
         "91",
@@ -244,11 +244,11 @@
       ],
       [
         "92",
-        55
+        53
       ],
       [
         "93",
-        28
+        29
       ],
       [
         "94",
@@ -263,11 +263,11 @@
         12
       ],
       [
-        "82.5",
-        6
+        "76.5",
+        5
       ],
       [
-        "76.5",
+        "82.5",
         5
       ],
       [
@@ -277,12 +277,58 @@
     ],
     "exempel": [
       {
-        "id": "F2iluuiWEH",
+        "id": "JLBEWsuwxk",
         "metadata": {
           "size": "PANTS-INCH-33",
           "pantsLength": "36",
-          "details": [
-            "Fickor"
+          "color": [
+            "Grå"
+          ],
+          "fabric": "Denim",
+          "material": [
+            "Ekologisk bomull"
+          ],
+          "brand": "Nudie Jeans",
+          "model": "Sleepy Sixten",
+          "demography": "Man",
+          "pattern": "Enfärgat",
+          "type": "Jeans",
+          "condition": "Mycket bra",
+          "measurement": {
+            "waistInCm": 94,
+            "innerLegLengthInCm": 87
+          }
+        }
+      },
+      {
+        "id": "JaVeSnFLg9",
+        "metadata": {
+          "size": "PANTS-INCH-33",
+          "defects": [
+            {
+              "id": "2488627011",
+              "type": "Lite smutsig",
+              "location": "Hela varan",
+              "category": "Tecken på användning"
+            },
+            {
+              "id": "4480755781",
+              "type": "Fläck",
+              "location": "Framsida",
+              "category": "Defekt"
+            },
+            {
+              "id": "4224510936",
+              "type": "Dålig uppläggning",
+              "location": "Benslut",
+              "category": "Alteration"
+            },
+            {
+              "id": "2598922265",
+              "type": "Fläck",
+              "location": "Baksida",
+              "category": "Defekt"
+            }
           ],
           "color": [
             "Blå"
@@ -291,48 +337,18 @@
           "material": [
             "Bomull"
           ],
-          "brand": "Wards",
-          "model": "Ring Denim",
-          "demography": "Man",
-          "pattern": "Övrigt",
-          "type": "Jeans",
-          "condition": "Mycket bra",
-          "productCode": "40369",
-          "measurement": {
-            "waistInCm": 82,
-            "innerLegLengthInCm": 92
-          }
-        }
-      },
-      {
-        "id": "T2LwuwoYdo",
-        "metadata": {
-          "size": "PANTS-INCH-33",
-          "pantsLength": "32",
-          "season": [
-            "Höst",
-            "Vinter"
-          ],
-          "color": [
-            "Brun"
-          ],
-          "fabric": "Manchester",
-          "material": [
-            "Bomull"
-          ],
-          "brand": "Polo Ralph Lauren",
+          "brand": "Evisu",
           "demography": "Man",
           "pattern": "Enfärgat",
-          "countryOfOrigin": "LK",
-          "type": "Manchesterbyxor",
-          "condition": "Mycket bra",
+          "countryOfOrigin": "CN",
+          "type": "Jeans",
+          "condition": "Acceptabelt",
           "measurement": {
-            "waistInCm": 88
+            "waistInCm": 84,
+            "innerLegLengthInCm": 75
           },
           "details": [
-            "Knappar",
-            "Fickor",
-            "Dragkedjestängning"
+            "Knappar"
           ]
         }
       },
@@ -388,25 +404,43 @@
         }
       },
       {
-        "id": "LiimQOZcQh",
+        "id": "SEGzH4C9h1",
         "metadata": {
           "size": "PANTS-INCH-33",
+          "defects": [
+            {
+              "type": "Smutsig",
+              "location": "Hela varan",
+              "id": "1353408649",
+              "category": "Defekt"
+            },
+            {
+              "type": "Missfärgad",
+              "location": "Hela varan",
+              "id": "1950059422",
+              "category": "Defekt"
+            }
+          ],
+          "season": [
+            "Vår",
+            "Sommar"
+          ],
           "color": [
-            "Blå"
+            "Grå",
+            "Vit"
           ],
-          "fabric": "Denim",
           "material": [
-            "Bomull",
-            "Elastan"
+            "Bomull"
           ],
-          "brand": "7 for All Mankind",
+          "brand": "Scotch & Soda",
           "demography": "Man",
-          "pattern": "Enfärgat",
-          "type": "Jeans",
-          "condition": "Bra",
+          "pattern": "Randig",
+          "countryOfOrigin": "ID",
+          "type": "Shorts",
+          "condition": "Acceptabelt",
+          "productCode": "1001.04.81115",
           "measurement": {
-            "waistInCm": 88,
-            "innerLegLengthInCm": 78
+            "waistInCm": 94
           }
         }
       }
