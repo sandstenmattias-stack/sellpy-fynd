@@ -1,5 +1,5 @@
 {
-  "kord": "2026-12-02T02:26:39.145Z",
+  "kord": "2026-12-03T07:17:42.020Z",
   "prisfallExempel": [
     {
       "id": "43bviBy0ya",
@@ -48,7 +48,7 @@
     "storlekstext": [
       [
         "PANTS-INCH-33",
-        20911
+        21057
       ]
     ],
     "byxlangd": [
@@ -70,7 +70,7 @@
       ],
       [
         "28",
-        21
+        23
       ],
       [
         "29",
@@ -78,7 +78,7 @@
       ],
       [
         "30",
-        1874
+        1892
       ],
       [
         "31",
@@ -86,7 +86,7 @@
       ],
       [
         "32",
-        7368
+        7421
       ],
       [
         "33",
@@ -94,15 +94,15 @@
       ],
       [
         "34",
-        4568
+        4578
       ],
       [
         "35",
-        14
+        13
       ],
       [
         "36",
-        447
+        465
       ],
       [
         "38",
@@ -140,31 +140,31 @@
       ],
       [
         "66",
-        38
+        39
       ],
       [
         "67",
-        34
+        33
       ],
       [
         "68",
-        85
+        87
       ],
       [
         "69",
-        54
+        55
       ],
       [
         "70",
-        168
+        170
       ],
       [
         "71",
-        166
+        167
       ],
       [
         "72",
-        228
+        229
       ],
       [
         "73",
@@ -172,87 +172,87 @@
       ],
       [
         "74",
-        383
+        390
       ],
       [
         "75",
-        550
+        553
       ],
       [
         "76",
-        605
+        616
       ],
       [
         "77",
-        648
+        647
       ],
       [
         "78",
-        833
+        841
       ],
       [
         "79",
-        636
+        646
       ],
       [
         "80",
-        1384
+        1382
       ],
       [
         "81",
-        803
+        806
       ],
       [
         "82",
-        1025
+        1024
       ],
       [
         "83",
-        710
+        723
       ],
       [
         "84",
-        746
+        745
       ],
       [
         "85",
-        712
+        717
       ],
       [
         "86",
-        552
+        556
       ],
       [
         "87",
-        374
+        379
       ],
       [
         "88",
-        351
+        359
       ],
       [
         "89",
-        166
+        163
       ],
       [
         "90",
-        170
+        176
       ],
       [
         "91",
-        72
+        75
       ],
       [
         "92",
-        53
+        54
       ],
       [
         "93",
-        29
+        30
       ],
       [
         "94",
-        18
+        17
       ],
       [
         "95",
@@ -260,44 +260,43 @@
       ],
       [
         "96",
-        12
+        13
       ],
       [
         "76.5",
         5
       ],
       [
-        "82.5",
-        5
+        "73.5",
+        4
       ],
       [
-        "73.5",
+        "77.5",
         4
       ]
     ],
     "exempel": [
       {
-        "id": "JLBEWsuwxk",
+        "id": "FJJiy1zWgL",
         "metadata": {
           "size": "PANTS-INCH-33",
-          "pantsLength": "36",
           "color": [
-            "Grå"
+            "Blå"
           ],
           "fabric": "Denim",
           "material": [
             "Ekologisk bomull"
           ],
-          "brand": "Nudie Jeans",
-          "model": "Sleepy Sixten",
+          "brand": "Asket",
+          "model": "THE LOOSE JEANS",
           "demography": "Man",
-          "pattern": "Enfärgat",
           "type": "Jeans",
           "condition": "Mycket bra",
           "measurement": {
-            "waistInCm": 94,
-            "innerLegLengthInCm": 87
-          }
+            "waistInCm": 90,
+            "innerLegLengthInCm": 79
+          },
+          "pattern": "Enfärgat"
         }
       },
       {
@@ -381,29 +380,6 @@
         }
       },
       {
-        "id": "FJJiy1zWgL",
-        "metadata": {
-          "size": "PANTS-INCH-33",
-          "color": [
-            "Blå"
-          ],
-          "fabric": "Denim",
-          "material": [
-            "Ekologisk bomull"
-          ],
-          "brand": "Asket",
-          "model": "THE LOOSE JEANS",
-          "demography": "Man",
-          "type": "Jeans",
-          "condition": "Mycket bra",
-          "measurement": {
-            "waistInCm": 90,
-            "innerLegLengthInCm": 79
-          },
-          "pattern": "Enfärgat"
-        }
-      },
-      {
         "id": "SEGzH4C9h1",
         "metadata": {
           "size": "PANTS-INCH-33",
@@ -442,6 +418,35 @@
           "measurement": {
             "waistInCm": 94
           }
+        }
+      },
+      {
+        "id": "a2KJCdyJPP",
+        "metadata": {
+          "size": "PANTS-INCH-33",
+          "pantsLength": "34",
+          "color": [
+            "Blå"
+          ],
+          "fabric": "Denim",
+          "material": [
+            "Bomull"
+          ],
+          "brand": "Levi Strauss & Co",
+          "model": "501",
+          "demography": "Man",
+          "pattern": "Enfärgat",
+          "type": "Jeans",
+          "condition": "Mycket bra",
+          "productCode": "X12945PC",
+          "measurement": {
+            "waistInCm": 84,
+            "innerLegLengthInCm": 80
+          },
+          "details": [
+            "Knappar",
+            "Fickor"
+          ]
         }
       }
     ]
