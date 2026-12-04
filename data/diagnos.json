@@ -1,5 +1,5 @@
 {
-  "kord": "2026-12-03T07:17:42.020Z",
+  "kord": "2026-12-04T14:49:51.491Z",
   "prisfallExempel": [
     {
       "id": "43bviBy0ya",
@@ -48,17 +48,13 @@
     "storlekstext": [
       [
         "PANTS-INCH-33",
-        21057
+        21286
       ]
     ],
     "byxlangd": [
       [
         "24",
         2
-      ],
-      [
-        "25",
-        1
       ],
       [
         "26",
@@ -74,35 +70,35 @@
       ],
       [
         "29",
-        11
+        10
       ],
       [
         "30",
-        1892
+        1921
       ],
       [
         "31",
-        29
+        30
       ],
       [
         "32",
-        7421
+        7512
       ],
       [
         "33",
-        72
+        67
       ],
       [
         "34",
-        4578
+        4661
       ],
       [
         "35",
-        13
+        12
       ],
       [
         "36",
-        465
+        467
       ],
       [
         "38",
@@ -132,7 +128,7 @@
       ],
       [
         "64",
-        23
+        22
       ],
       [
         "65",
@@ -140,7 +136,7 @@
       ],
       [
         "66",
-        39
+        42
       ],
       [
         "67",
@@ -156,11 +152,11 @@
       ],
       [
         "70",
-        170
+        167
       ],
       [
         "71",
-        167
+        170
       ],
       [
         "72",
@@ -168,83 +164,83 @@
       ],
       [
         "73",
-        287
+        281
       ],
       [
         "74",
-        390
+        394
       ],
       [
         "75",
-        553
+        567
       ],
       [
         "76",
-        616
+        628
       ],
       [
         "77",
-        647
+        659
       ],
       [
         "78",
-        841
+        857
       ],
       [
         "79",
-        646
+        653
       ],
       [
         "80",
-        1382
+        1400
       ],
       [
         "81",
-        806
+        822
       ],
       [
         "82",
-        1024
+        1047
       ],
       [
         "83",
-        723
+        732
       ],
       [
         "84",
-        745
+        762
       ],
       [
         "85",
-        717
+        722
       ],
       [
         "86",
-        556
+        560
       ],
       [
         "87",
-        379
+        381
       ],
       [
         "88",
-        359
+        367
       ],
       [
         "89",
-        163
+        164
       ],
       [
         "90",
-        176
+        174
       ],
       [
         "91",
-        75
+        76
       ],
       [
         "92",
-        54
+        53
       ],
       [
         "93",
@@ -252,7 +248,7 @@
       ],
       [
         "94",
-        17
+        19
       ],
       [
         "95",
@@ -260,7 +256,7 @@
       ],
       [
         "96",
-        13
+        12
       ],
       [
         "76.5",
@@ -277,26 +273,89 @@
     ],
     "exempel": [
       {
-        "id": "FJJiy1zWgL",
+        "id": "F2iluuiWEH",
         "metadata": {
           "size": "PANTS-INCH-33",
+          "pantsLength": "36",
+          "details": [
+            "Fickor"
+          ],
           "color": [
             "Blå"
           ],
           "fabric": "Denim",
           "material": [
-            "Ekologisk bomull"
+            "Bomull"
           ],
-          "brand": "Asket",
-          "model": "THE LOOSE JEANS",
+          "brand": "Wards",
+          "model": "Ring Denim",
           "demography": "Man",
+          "pattern": "Övrigt",
           "type": "Jeans",
           "condition": "Mycket bra",
+          "productCode": "40369",
           "measurement": {
-            "waistInCm": 90,
-            "innerLegLengthInCm": 79
+            "waistInCm": 82,
+            "innerLegLengthInCm": 92
+          }
+        }
+      },
+      {
+        "id": "a2KJCdyJPP",
+        "metadata": {
+          "size": "PANTS-INCH-33",
+          "pantsLength": "34",
+          "color": [
+            "Blå"
+          ],
+          "fabric": "Denim",
+          "material": [
+            "Bomull"
+          ],
+          "brand": "Levi Strauss & Co",
+          "model": "501",
+          "demography": "Man",
+          "pattern": "Enfärgat",
+          "type": "Jeans",
+          "condition": "Mycket bra",
+          "productCode": "X12945PC",
+          "measurement": {
+            "waistInCm": 84,
+            "innerLegLengthInCm": 80
           },
-          "pattern": "Enfärgat"
+          "details": [
+            "Knappar",
+            "Fickor"
+          ]
+        }
+      },
+      {
+        "id": "oK3ZysGoIX",
+        "metadata": {
+          "size": "PANTS-INCH-33",
+          "pantsLength": "32",
+          "color": [
+            "Blå"
+          ],
+          "fabric": "Denim",
+          "material": [
+            "Bomull"
+          ],
+          "brand": "Levi's Made & Crafted",
+          "demography": "Man",
+          "pattern": "Övrigt",
+          "countryOfOrigin": "AD",
+          "type": "Jeans",
+          "condition": "Mycket bra",
+          "productCode": "17599-0002",
+          "measurement": {
+            "waistInCm": 88,
+            "innerLegLengthInCm": 66
+          },
+          "details": [
+            "Knappar",
+            "Fickor"
+          ]
         }
       },
       {
@@ -372,76 +431,6 @@
           "measurement": {
             "waistInCm": 86,
             "innerLegLengthInCm": 81
-          },
-          "details": [
-            "Knappar",
-            "Fickor"
-          ]
-        }
-      },
-      {
-        "id": "SEGzH4C9h1",
-        "metadata": {
-          "size": "PANTS-INCH-33",
-          "defects": [
-            {
-              "type": "Smutsig",
-              "location": "Hela varan",
-              "id": "1353408649",
-              "category": "Defekt"
-            },
-            {
-              "type": "Missfärgad",
-              "location": "Hela varan",
-              "id": "1950059422",
-              "category": "Defekt"
-            }
-          ],
-          "season": [
-            "Vår",
-            "Sommar"
-          ],
-          "color": [
-            "Grå",
-            "Vit"
-          ],
-          "material": [
-            "Bomull"
-          ],
-          "brand": "Scotch & Soda",
-          "demography": "Man",
-          "pattern": "Randig",
-          "countryOfOrigin": "ID",
-          "type": "Shorts",
-          "condition": "Acceptabelt",
-          "productCode": "1001.04.81115",
-          "measurement": {
-            "waistInCm": 94
-          }
-        }
-      },
-      {
-        "id": "a2KJCdyJPP",
-        "metadata": {
-          "size": "PANTS-INCH-33",
-          "pantsLength": "34",
-          "color": [
-            "Blå"
-          ],
-          "fabric": "Denim",
-          "material": [
-            "Bomull"
-          ],
-          "brand": "Levi Strauss & Co",
-          "model": "501",
-          "demography": "Man",
-          "pattern": "Enfärgat",
-          "type": "Jeans",
-          "condition": "Mycket bra",
-          "productCode": "X12945PC",
-          "measurement": {
-            "waistInCm": 84,
-            "innerLegLengthInCm": 80
           },
           "details": [
             "Knappar",
