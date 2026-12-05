@@ -1,5 +1,5 @@
 {
-  "kord": "2026-12-04T14:49:51.491Z",
+  "kord": "2026-12-05T15:36:59.042Z",
   "prisfallExempel": [
     {
       "id": "43bviBy0ya",
@@ -48,7 +48,7 @@
     "storlekstext": [
       [
         "PANTS-INCH-33",
-        21286
+        21250
       ]
     ],
     "byxlangd": [
@@ -74,7 +74,7 @@
       ],
       [
         "30",
-        1921
+        1909
       ],
       [
         "31",
@@ -82,7 +82,7 @@
       ],
       [
         "32",
-        7512
+        7507
       ],
       [
         "33",
@@ -90,7 +90,7 @@
       ],
       [
         "34",
-        4661
+        4656
       ],
       [
         "35",
@@ -98,7 +98,7 @@
       ],
       [
         "36",
-        467
+        468
       ],
       [
         "38",
@@ -128,7 +128,7 @@
       ],
       [
         "64",
-        22
+        21
       ],
       [
         "65",
@@ -136,15 +136,15 @@
       ],
       [
         "66",
-        42
+        41
       ],
       [
         "67",
-        33
+        34
       ],
       [
         "68",
-        87
+        85
       ],
       [
         "69",
@@ -156,15 +156,15 @@
       ],
       [
         "71",
-        170
+        168
       ],
       [
         "72",
-        229
+        228
       ],
       [
         "73",
-        281
+        279
       ],
       [
         "74",
@@ -172,23 +172,23 @@
       ],
       [
         "75",
-        567
+        563
       ],
       [
         "76",
-        628
+        629
       ],
       [
         "77",
-        659
+        654
       ],
       [
         "78",
-        857
+        855
       ],
       [
         "79",
-        653
+        656
       ],
       [
         "80",
@@ -196,35 +196,35 @@
       ],
       [
         "81",
-        822
+        820
       ],
       [
         "82",
-        1047
+        1046
       ],
       [
         "83",
-        732
+        735
       ],
       [
         "84",
-        762
+        761
       ],
       [
         "85",
-        722
+        721
       ],
       [
         "86",
-        560
+        558
       ],
       [
         "87",
-        381
+        382
       ],
       [
         "88",
-        367
+        368
       ],
       [
         "89",
@@ -232,15 +232,15 @@
       ],
       [
         "90",
-        174
+        176
       ],
       [
         "91",
-        76
+        77
       ],
       [
         "92",
-        53
+        52
       ],
       [
         "93",
@@ -248,7 +248,7 @@
       ],
       [
         "94",
-        19
+        21
       ],
       [
         "95",
@@ -272,6 +272,45 @@
       ]
     ],
     "exempel": [
+      {
+        "id": "1vhKF07JfW",
+        "metadata": {
+          "size": "PANTS-INCH-33",
+          "defects": [
+            {
+              "type": "Färgförlust",
+              "location": "Hela varan",
+              "id": "2444221911",
+              "category": "Defekt"
+            }
+          ],
+          "season": [
+            "Vår",
+            "Sommar"
+          ],
+          "color": [
+            "Beige"
+          ],
+          "material": [
+            "Bomull"
+          ],
+          "brand": "Stone Island",
+          "model": "Type Sl",
+          "demography": "Man",
+          "pattern": "Enfärgat",
+          "countryOfOrigin": "RO",
+          "type": "Cargoshorts",
+          "condition": "Acceptabelt",
+          "productCode": "637103927705",
+          "measurement": {
+            "waistInCm": 78
+          },
+          "details": [
+            "Knappar",
+            "Fickor"
+          ]
+        }
+      },
       {
         "id": "F2iluuiWEH",
         "metadata": {
@@ -298,35 +337,6 @@
             "waistInCm": 82,
             "innerLegLengthInCm": 92
           }
-        }
-      },
-      {
-        "id": "a2KJCdyJPP",
-        "metadata": {
-          "size": "PANTS-INCH-33",
-          "pantsLength": "34",
-          "color": [
-            "Blå"
-          ],
-          "fabric": "Denim",
-          "material": [
-            "Bomull"
-          ],
-          "brand": "Levi Strauss & Co",
-          "model": "501",
-          "demography": "Man",
-          "pattern": "Enfärgat",
-          "type": "Jeans",
-          "condition": "Mycket bra",
-          "productCode": "X12945PC",
-          "measurement": {
-            "waistInCm": 84,
-            "innerLegLengthInCm": 80
-          },
-          "details": [
-            "Knappar",
-            "Fickor"
-          ]
         }
       },
       {
@@ -359,35 +369,9 @@
         }
       },
       {
-        "id": "JaVeSnFLg9",
+        "id": "hd6gfYafDl",
         "metadata": {
           "size": "PANTS-INCH-33",
-          "defects": [
-            {
-              "id": "2488627011",
-              "type": "Lite smutsig",
-              "location": "Hela varan",
-              "category": "Tecken på användning"
-            },
-            {
-              "id": "4480755781",
-              "type": "Fläck",
-              "location": "Framsida",
-              "category": "Defekt"
-            },
-            {
-              "id": "4224510936",
-              "type": "Dålig uppläggning",
-              "location": "Benslut",
-              "category": "Alteration"
-            },
-            {
-              "id": "2598922265",
-              "type": "Fläck",
-              "location": "Baksida",
-              "category": "Defekt"
-            }
-          ],
           "color": [
             "Blå"
           ],
@@ -395,47 +379,44 @@
           "material": [
             "Bomull"
           ],
-          "brand": "Evisu",
+          "brand": "Levi Strauss & Co",
+          "model": "501",
           "demography": "Man",
-          "pattern": "Enfärgat",
-          "countryOfOrigin": "CN",
-          "type": "Jeans",
-          "condition": "Acceptabelt",
-          "measurement": {
-            "waistInCm": 84,
-            "innerLegLengthInCm": 75
-          },
-          "details": [
-            "Knappar"
-          ]
-        }
-      },
-      {
-        "id": "jrhQP1xWuf",
-        "metadata": {
-          "size": "PANTS-INCH-33",
-          "pantsLength": "34",
-          "color": [
-            "Blå"
-          ],
-          "fabric": "Denim",
-          "material": [
-            "Bomull"
-          ],
-          "brand": "Nudie Jeans",
-          "demography": "Man",
-          "pattern": "Enfärgat",
-          "countryOfOrigin": "IT",
+          "pattern": "Övrigt",
           "type": "Jeans",
           "condition": "Mycket bra",
           "measurement": {
-            "waistInCm": 86,
-            "innerLegLengthInCm": 81
+            "waistInCm": 88,
+            "innerLegLengthInCm": 77
           },
           "details": [
             "Knappar",
             "Fickor"
           ]
+        }
+      },
+      {
+        "id": "5mXxG2q8e4",
+        "metadata": {
+          "size": "PANTS-INCH-33",
+          "color": [
+            "Blå"
+          ],
+          "fabric": "Denim",
+          "material": [
+            "Bomull",
+            "Polyuretan"
+          ],
+          "brand": "Edwin",
+          "demography": "Man",
+          "pattern": "Enfärgat",
+          "countryOfOrigin": "JP",
+          "type": "Jeans",
+          "condition": "Mycket bra",
+          "measurement": {
+            "waistInCm": 92,
+            "innerLegLengthInCm": 91
+          }
         }
       }
     ]
