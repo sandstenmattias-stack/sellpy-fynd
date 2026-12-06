@@ -1,5 +1,5 @@
 {
-  "kord": "2026-12-05T15:36:59.042Z",
+  "kord": "2026-12-06T15:38:53.683Z",
   "prisfallExempel": [
     {
       "id": "43bviBy0ya",
@@ -48,7 +48,7 @@
     "storlekstext": [
       [
         "PANTS-INCH-33",
-        21250
+        21066
       ]
     ],
     "byxlangd": [
@@ -74,7 +74,7 @@
       ],
       [
         "30",
-        1909
+        1901
       ],
       [
         "31",
@@ -82,7 +82,7 @@
       ],
       [
         "32",
-        7507
+        7426
       ],
       [
         "33",
@@ -90,7 +90,7 @@
       ],
       [
         "34",
-        4656
+        4611
       ],
       [
         "35",
@@ -98,7 +98,7 @@
       ],
       [
         "36",
-        468
+        464
       ],
       [
         "38",
@@ -128,7 +128,7 @@
       ],
       [
         "64",
-        21
+        20
       ],
       [
         "65",
@@ -136,19 +136,19 @@
       ],
       [
         "66",
-        41
+        40
       ],
       [
         "67",
-        34
+        33
       ],
       [
         "68",
-        85
+        84
       ],
       [
         "69",
-        55
+        53
       ],
       [
         "70",
@@ -156,7 +156,7 @@
       ],
       [
         "71",
-        168
+        167
       ],
       [
         "72",
@@ -164,71 +164,71 @@
       ],
       [
         "73",
-        279
+        276
       ],
       [
         "74",
-        394
+        393
       ],
       [
         "75",
-        563
+        562
       ],
       [
         "76",
-        629
+        625
       ],
       [
         "77",
-        654
+        650
       ],
       [
         "78",
-        855
+        850
       ],
       [
         "79",
-        656
+        649
       ],
       [
         "80",
-        1400
+        1382
       ],
       [
         "81",
-        820
+        812
       ],
       [
         "82",
-        1046
+        1039
       ],
       [
         "83",
-        735
+        726
       ],
       [
         "84",
-        761
+        747
       ],
       [
         "85",
-        721
+        713
       ],
       [
         "86",
-        558
+        556
       ],
       [
         "87",
-        382
+        376
       ],
       [
         "88",
-        368
+        361
       ],
       [
         "89",
-        164
+        161
       ],
       [
         "90",
@@ -312,12 +312,28 @@
         }
       },
       {
-        "id": "F2iluuiWEH",
+        "id": "xlyGjKD75k",
         "metadata": {
           "size": "PANTS-INCH-33",
-          "pantsLength": "36",
-          "details": [
-            "Fickor"
+          "defects": [
+            {
+              "type": "Smutsig",
+              "location": "Framsida",
+              "id": "1043566191",
+              "category": "Defekt"
+            },
+            {
+              "type": "Smutsig",
+              "location": "Nedre kant",
+              "id": "2353262414",
+              "category": "Defekt"
+            },
+            {
+              "type": "Trasig söm",
+              "location": "Nedre kant",
+              "id": "2855528855",
+              "category": "Defekt"
+            }
           ],
           "color": [
             "Blå"
@@ -326,17 +342,20 @@
           "material": [
             "Bomull"
           ],
-          "brand": "Wards",
-          "model": "Ring Denim",
+          "brand": "True Religion",
           "demography": "Man",
-          "pattern": "Övrigt",
+          "pattern": "Enfärgat",
+          "countryOfOrigin": "US",
           "type": "Jeans",
-          "condition": "Mycket bra",
-          "productCode": "40369",
+          "condition": "Acceptabelt",
           "measurement": {
-            "waistInCm": 82,
-            "innerLegLengthInCm": 92
-          }
+            "waistInCm": 94,
+            "innerLegLengthInCm": 83
+          },
+          "details": [
+            "Knappar",
+            "Fickor"
+          ]
         }
       },
       {
@@ -369,11 +388,12 @@
         }
       },
       {
-        "id": "hd6gfYafDl",
+        "id": "vYKtIGv4iu",
         "metadata": {
           "size": "PANTS-INCH-33",
+          "pantsLength": "36",
           "color": [
-            "Blå"
+            "Svart"
           ],
           "fabric": "Denim",
           "material": [
@@ -385,9 +405,10 @@
           "pattern": "Övrigt",
           "type": "Jeans",
           "condition": "Mycket bra",
+          "productCode": "501018",
           "measurement": {
-            "waistInCm": 88,
-            "innerLegLengthInCm": 77
+            "waistInCm": 80,
+            "innerLegLengthInCm": 78
           },
           "details": [
             "Knappar",
