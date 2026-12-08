@@ -1,20 +1,6 @@
 {
-  "kord": "2026-12-06T15:38:53.683Z",
+  "kord": "2026-12-08T18:23:54.174Z",
   "prisfallExempel": [
-    {
-      "id": "43bviBy0ya",
-      "pricing": {
-        "amount": 110,
-        "currency": "SEK"
-      },
-      "priceDrop_SE": {
-        "oldPrice": {
-          "amount": 13000,
-          "currency": "SEK"
-        },
-        "showUntil": 1796030572027
-      }
-    },
     {
       "id": "RMuxHhZiou",
       "pricing": {
@@ -32,15 +18,29 @@
     {
       "id": "sfrwLgwmHc",
       "pricing": {
-        "amount": 295,
+        "amount": 290,
         "currency": "SEK"
       },
       "priceDrop_SE": {
         "oldPrice": {
-          "amount": 30500,
+          "amount": 29500,
           "currency": "SEK"
         },
-        "showUntil": 1796077493264
+        "showUntil": 1796684824239
+      }
+    },
+    {
+      "id": "mv6IUZWBne",
+      "pricing": {
+        "amount": 180,
+        "currency": "SEK"
+      },
+      "priceDrop_SE": {
+        "oldPrice": {
+          "amount": 19000,
+          "currency": "SEK"
+        },
+        "showUntil": 1796650364882
       }
     }
   ],
@@ -48,7 +48,7 @@
     "storlekstext": [
       [
         "PANTS-INCH-33",
-        21066
+        21035
       ]
     ],
     "byxlangd": [
@@ -66,7 +66,7 @@
       ],
       [
         "28",
-        23
+        24
       ],
       [
         "29",
@@ -74,23 +74,23 @@
       ],
       [
         "30",
-        1901
+        1891
       ],
       [
         "31",
-        30
+        31
       ],
       [
         "32",
-        7426
+        7427
       ],
       [
         "33",
-        67
+        68
       ],
       [
         "34",
-        4611
+        4622
       ],
       [
         "35",
@@ -98,7 +98,7 @@
       ],
       [
         "36",
-        464
+        462
       ],
       [
         "38",
@@ -106,7 +106,7 @@
       ],
       [
         "40",
-        3
+        2
       ]
     ],
     "innerbenCm": [
@@ -128,123 +128,123 @@
       ],
       [
         "64",
-        20
+        19
       ],
       [
         "65",
-        35
-      ],
-      [
-        "66",
-        40
-      ],
-      [
-        "67",
         33
       ],
       [
+        "66",
+        41
+      ],
+      [
+        "67",
+        32
+      ],
+      [
         "68",
-        84
+        86
       ],
       [
         "69",
-        53
+        54
       ],
       [
         "70",
-        167
+        168
       ],
       [
         "71",
-        167
+        166
       ],
       [
         "72",
-        228
+        224
       ],
       [
         "73",
-        276
+        272
       ],
       [
         "74",
-        393
+        387
       ],
       [
         "75",
-        562
+        560
       ],
       [
         "76",
-        625
+        624
       ],
       [
         "77",
-        650
+        645
       ],
       [
         "78",
-        850
+        845
       ],
       [
         "79",
-        649
+        648
       ],
       [
         "80",
-        1382
+        1381
       ],
       [
         "81",
-        812
+        806
       ],
       [
         "82",
-        1039
+        1042
       ],
       [
         "83",
-        726
+        712
       ],
       [
         "84",
-        747
+        743
       ],
       [
         "85",
-        713
+        714
       ],
       [
         "86",
-        556
+        563
       ],
       [
         "87",
-        376
+        388
       ],
       [
         "88",
-        361
+        355
       ],
       [
         "89",
-        161
+        167
       ],
       [
         "90",
-        176
+        175
       ],
       [
         "91",
-        77
+        74
       ],
       [
         "92",
-        52
+        51
       ],
       [
         "93",
-        30
+        28
       ],
       [
         "94",
@@ -259,7 +259,7 @@
         12
       ],
       [
-        "76.5",
+        "77.5",
         5
       ],
       [
@@ -267,97 +267,11 @@
         4
       ],
       [
-        "77.5",
+        "76.5",
         4
       ]
     ],
     "exempel": [
-      {
-        "id": "1vhKF07JfW",
-        "metadata": {
-          "size": "PANTS-INCH-33",
-          "defects": [
-            {
-              "type": "Färgförlust",
-              "location": "Hela varan",
-              "id": "2444221911",
-              "category": "Defekt"
-            }
-          ],
-          "season": [
-            "Vår",
-            "Sommar"
-          ],
-          "color": [
-            "Beige"
-          ],
-          "material": [
-            "Bomull"
-          ],
-          "brand": "Stone Island",
-          "model": "Type Sl",
-          "demography": "Man",
-          "pattern": "Enfärgat",
-          "countryOfOrigin": "RO",
-          "type": "Cargoshorts",
-          "condition": "Acceptabelt",
-          "productCode": "637103927705",
-          "measurement": {
-            "waistInCm": 78
-          },
-          "details": [
-            "Knappar",
-            "Fickor"
-          ]
-        }
-      },
-      {
-        "id": "xlyGjKD75k",
-        "metadata": {
-          "size": "PANTS-INCH-33",
-          "defects": [
-            {
-              "type": "Smutsig",
-              "location": "Framsida",
-              "id": "1043566191",
-              "category": "Defekt"
-            },
-            {
-              "type": "Smutsig",
-              "location": "Nedre kant",
-              "id": "2353262414",
-              "category": "Defekt"
-            },
-            {
-              "type": "Trasig söm",
-              "location": "Nedre kant",
-              "id": "2855528855",
-              "category": "Defekt"
-            }
-          ],
-          "color": [
-            "Blå"
-          ],
-          "fabric": "Denim",
-          "material": [
-            "Bomull"
-          ],
-          "brand": "True Religion",
-          "demography": "Man",
-          "pattern": "Enfärgat",
-          "countryOfOrigin": "US",
-          "type": "Jeans",
-          "condition": "Acceptabelt",
-          "measurement": {
-            "waistInCm": 94,
-            "innerLegLengthInCm": 83
-          },
-          "details": [
-            "Knappar",
-            "Fickor"
-          ]
-        }
-      },
       {
         "id": "oK3ZysGoIX",
         "metadata": {
@@ -417,26 +331,134 @@
         }
       },
       {
-        "id": "5mXxG2q8e4",
+        "id": "xlyGjKD75k",
         "metadata": {
           "size": "PANTS-INCH-33",
+          "defects": [
+            {
+              "type": "Smutsig",
+              "location": "Framsida",
+              "id": "1043566191",
+              "category": "Defekt"
+            },
+            {
+              "type": "Smutsig",
+              "location": "Nedre kant",
+              "id": "2353262414",
+              "category": "Defekt"
+            },
+            {
+              "type": "Trasig söm",
+              "location": "Nedre kant",
+              "id": "2855528855",
+              "category": "Defekt"
+            }
+          ],
+          "color": [
+            "Blå"
+          ],
+          "fabric": "Denim",
+          "material": [
+            "Bomull"
+          ],
+          "brand": "True Religion",
+          "demography": "Man",
+          "pattern": "Enfärgat",
+          "countryOfOrigin": "US",
+          "type": "Jeans",
+          "condition": "Acceptabelt",
+          "measurement": {
+            "waistInCm": 94,
+            "innerLegLengthInCm": 83
+          },
+          "details": [
+            "Knappar",
+            "Fickor"
+          ]
+        }
+      },
+      {
+        "id": "AVF6Rx7Na2",
+        "metadata": {
+          "size": "PANTS-INCH-33",
+          "defects": [
+            {
+              "id": "2171515911",
+              "type": "Lite smutsig",
+              "location": "Nedre kant",
+              "category": "Tecken på användning"
+            },
+            {
+              "id": "4683013292",
+              "type": "Lagning",
+              "location": "Gren",
+              "category": "Alteration"
+            }
+          ],
+          "pantsLength": "34",
           "color": [
             "Blå"
           ],
           "fabric": "Denim",
           "material": [
             "Bomull",
-            "Polyuretan"
+            "Elastan"
           ],
-          "brand": "Edwin",
+          "brand": "Nudie Jeans",
+          "model": "Average Joe",
           "demography": "Man",
           "pattern": "Enfärgat",
-          "countryOfOrigin": "JP",
           "type": "Jeans",
           "condition": "Mycket bra",
+          "productCode": "NJ2722",
           "measurement": {
-            "waistInCm": 92,
-            "innerLegLengthInCm": 91
+            "waistInCm": 80,
+            "innerLegLengthInCm": 81
+          },
+          "details": [
+            "Knappar",
+            "Fickor"
+          ]
+        }
+      },
+      {
+        "id": "SEGzH4C9h1",
+        "metadata": {
+          "size": "PANTS-INCH-33",
+          "defects": [
+            {
+              "type": "Smutsig",
+              "location": "Hela varan",
+              "id": "1353408649",
+              "category": "Defekt"
+            },
+            {
+              "type": "Missfärgad",
+              "location": "Hela varan",
+              "id": "1950059422",
+              "category": "Defekt"
+            }
+          ],
+          "season": [
+            "Vår",
+            "Sommar"
+          ],
+          "color": [
+            "Grå",
+            "Vit"
+          ],
+          "material": [
+            "Bomull"
+          ],
+          "brand": "Scotch & Soda",
+          "demography": "Man",
+          "pattern": "Randig",
+          "countryOfOrigin": "ID",
+          "type": "Shorts",
+          "condition": "Acceptabelt",
+          "productCode": "1001.04.81115",
+          "measurement": {
+            "waistInCm": 94
           }
         }
       }
