@@ -1,18 +1,18 @@
 {
-  "kord": "2026-12-08T18:23:54.174Z",
+  "kord": "2026-12-09T20:56:47.611Z",
   "prisfallExempel": [
     {
       "id": "RMuxHhZiou",
       "pricing": {
-        "amount": 50,
+        "amount": 45,
         "currency": "SEK"
       },
       "priceDrop_SE": {
         "oldPrice": {
-          "amount": 5500,
+          "amount": 5000,
           "currency": "SEK"
         },
-        "showUntil": 1796234198632
+        "showUntil": 1796930766965
       }
     },
     {
@@ -48,7 +48,7 @@
     "storlekstext": [
       [
         "PANTS-INCH-33",
-        21035
+        21105
       ]
     ],
     "byxlangd": [
@@ -70,7 +70,7 @@
       ],
       [
         "29",
-        10
+        11
       ],
       [
         "30",
@@ -78,19 +78,19 @@
       ],
       [
         "31",
-        31
+        30
       ],
       [
         "32",
-        7427
+        7429
       ],
       [
         "33",
-        68
+        69
       ],
       [
         "34",
-        4622
+        4668
       ],
       [
         "35",
@@ -98,7 +98,7 @@
       ],
       [
         "36",
-        462
+        473
       ],
       [
         "38",
@@ -120,7 +120,7 @@
       ],
       [
         "62",
-        7
+        6
       ],
       [
         "63",
@@ -132,11 +132,11 @@
       ],
       [
         "65",
-        33
+        32
       ],
       [
         "66",
-        41
+        40
       ],
       [
         "67",
@@ -148,47 +148,47 @@
       ],
       [
         "69",
-        54
+        55
       ],
       [
         "70",
-        168
+        170
       ],
       [
         "71",
-        166
+        167
       ],
       [
         "72",
-        224
+        221
       ],
       [
         "73",
-        272
+        275
       ],
       [
         "74",
-        387
+        393
       ],
       [
         "75",
-        560
+        548
       ],
       [
         "76",
-        624
+        632
       ],
       [
         "77",
-        645
+        635
       ],
       [
         "78",
-        845
+        841
       ],
       [
         "79",
-        648
+        654
       ],
       [
         "80",
@@ -196,43 +196,43 @@
       ],
       [
         "81",
-        806
+        817
       ],
       [
         "82",
-        1042
+        1052
       ],
       [
         "83",
-        712
+        720
       ],
       [
         "84",
-        743
+        745
       ],
       [
         "85",
-        714
+        718
       ],
       [
         "86",
-        563
+        574
       ],
       [
         "87",
-        388
+        389
       ],
       [
         "88",
-        355
+        368
       ],
       [
         "89",
-        167
+        168
       ],
       [
         "90",
-        175
+        179
       ],
       [
         "91",
@@ -240,7 +240,7 @@
       ],
       [
         "92",
-        51
+        52
       ],
       [
         "93",
@@ -252,7 +252,7 @@
       ],
       [
         "95",
-        15
+        16
       ],
       [
         "96",
@@ -273,9 +273,23 @@
     ],
     "exempel": [
       {
-        "id": "oK3ZysGoIX",
+        "id": "V9CsHWYBaE",
         "metadata": {
           "size": "PANTS-INCH-33",
+          "defects": [
+            {
+              "type": "Fläck",
+              "location": "Framsida",
+              "id": "2435863355",
+              "category": "Defekt"
+            },
+            {
+              "type": "Slitet",
+              "location": "Gren",
+              "id": "3504747345",
+              "category": "Defekt"
+            }
+          ],
           "pantsLength": "32",
           "color": [
             "Blå"
@@ -284,16 +298,17 @@
           "material": [
             "Bomull"
           ],
-          "brand": "Levi's Made & Crafted",
+          "brand": "Levi Strauss & Co",
+          "model": "501",
           "demography": "Man",
-          "pattern": "Övrigt",
-          "countryOfOrigin": "AD",
+          "pattern": "Enfärgat",
+          "countryOfOrigin": "ID",
           "type": "Jeans",
-          "condition": "Mycket bra",
-          "productCode": "17599-0002",
+          "condition": "Acceptabelt",
+          "productCode": "S40154",
           "measurement": {
-            "waistInCm": 88,
-            "innerLegLengthInCm": 66
+            "waistInCm": 86,
+            "innerLegLengthInCm": 80
           },
           "details": [
             "Knappar",
@@ -302,32 +317,38 @@
         }
       },
       {
-        "id": "vYKtIGv4iu",
+        "id": "E5thtBtcKt",
         "metadata": {
           "size": "PANTS-INCH-33",
-          "pantsLength": "36",
+          "defects": [
+            {
+              "id": "3200087238",
+              "type": "Litet hål",
+              "location": "Gren",
+              "category": "Tecken på användning"
+            }
+          ],
+          "pantsLength": "32",
           "color": [
-            "Svart"
+            "Brun"
           ],
           "fabric": "Denim",
           "material": [
             "Bomull"
           ],
           "brand": "Levi Strauss & Co",
-          "model": "501",
+          "model": "555",
           "demography": "Man",
-          "pattern": "Övrigt",
+          "pattern": "Enfärgat",
+          "countryOfOrigin": "ID",
+          "pantsFit": "Relaxed",
           "type": "Jeans",
-          "condition": "Mycket bra",
-          "productCode": "501018",
+          "condition": "Nytt",
+          "productCode": "S110760",
           "measurement": {
-            "waistInCm": 80,
+            "waistInCm": 84,
             "innerLegLengthInCm": 78
-          },
-          "details": [
-            "Knappar",
-            "Fickor"
-          ]
+          }
         }
       },
       {
@@ -378,24 +399,9 @@
         }
       },
       {
-        "id": "AVF6Rx7Na2",
+        "id": "wjMf8oFLf5",
         "metadata": {
           "size": "PANTS-INCH-33",
-          "defects": [
-            {
-              "id": "2171515911",
-              "type": "Lite smutsig",
-              "location": "Nedre kant",
-              "category": "Tecken på användning"
-            },
-            {
-              "id": "4683013292",
-              "type": "Lagning",
-              "location": "Gren",
-              "category": "Alteration"
-            }
-          ],
-          "pantsLength": "34",
           "color": [
             "Blå"
           ],
@@ -404,61 +410,52 @@
             "Bomull",
             "Elastan"
           ],
-          "brand": "Nudie Jeans",
-          "model": "Average Joe",
+          "brand": "Arket",
           "demography": "Man",
           "pattern": "Enfärgat",
+          "countryOfOrigin": "TR",
           "type": "Jeans",
           "condition": "Mycket bra",
-          "productCode": "NJ2722",
+          "productCode": "1230532",
           "measurement": {
-            "waistInCm": 80,
-            "innerLegLengthInCm": 81
-          },
-          "details": [
-            "Knappar",
-            "Fickor"
-          ]
+            "waistInCm": 84,
+            "innerLegLengthInCm": 80
+          }
         }
       },
       {
-        "id": "SEGzH4C9h1",
+        "id": "MwL888OikI",
         "metadata": {
           "size": "PANTS-INCH-33",
           "defects": [
             {
-              "type": "Smutsig",
-              "location": "Hela varan",
-              "id": "1353408649",
-              "category": "Defekt"
+              "id": "1244431405",
+              "type": "Liten trasig söm",
+              "location": "Sida",
+              "category": "Tecken på användning"
             },
             {
-              "type": "Missfärgad",
-              "location": "Hela varan",
-              "id": "1950059422",
-              "category": "Defekt"
+              "id": "4163733489",
+              "type": "Insydd",
+              "location": "Ben",
+              "category": "Alteration"
             }
           ],
-          "season": [
-            "Vår",
-            "Sommar"
-          ],
+          "pantsLength": "32",
           "color": [
-            "Grå",
-            "Vit"
+            "Blå"
           ],
+          "fabric": "Denim",
           "material": [
             "Bomull"
           ],
-          "brand": "Scotch & Soda",
+          "brand": "Indigofera",
           "demography": "Man",
-          "pattern": "Randig",
-          "countryOfOrigin": "ID",
-          "type": "Shorts",
-          "condition": "Acceptabelt",
-          "productCode": "1001.04.81115",
+          "type": "Jeans",
+          "condition": "Bra",
           "measurement": {
-            "waistInCm": 94
+            "waistInCm": 86,
+            "innerLegLengthInCm": 71
           }
         }
       }
