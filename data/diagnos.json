@@ -1,5 +1,5 @@
 {
-  "kord": "2026-12-09T20:56:47.611Z",
+  "kord": "2026-12-10T22:41:24.494Z",
   "prisfallExempel": [
     {
       "id": "RMuxHhZiou",
@@ -48,7 +48,7 @@
     "storlekstext": [
       [
         "PANTS-INCH-33",
-        21105
+        21225
       ]
     ],
     "byxlangd": [
@@ -74,23 +74,23 @@
       ],
       [
         "30",
-        1891
+        1902
       ],
       [
         "31",
-        30
+        28
       ],
       [
         "32",
-        7429
+        7475
       ],
       [
         "33",
-        69
+        72
       ],
       [
         "34",
-        4668
+        4697
       ],
       [
         "35",
@@ -98,7 +98,7 @@
       ],
       [
         "36",
-        473
+        470
       ],
       [
         "38",
@@ -140,15 +140,15 @@
       ],
       [
         "67",
-        32
+        33
       ],
       [
         "68",
-        86
+        87
       ],
       [
         "69",
-        55
+        56
       ],
       [
         "70",
@@ -156,39 +156,39 @@
       ],
       [
         "71",
-        167
+        165
       ],
       [
         "72",
-        221
+        220
       ],
       [
         "73",
-        275
+        273
       ],
       [
         "74",
-        393
+        399
       ],
       [
         "75",
-        548
+        552
       ],
       [
         "76",
-        632
+        633
       ],
       [
         "77",
-        635
+        646
       ],
       [
         "78",
-        841
+        836
       ],
       [
         "79",
-        654
+        660
       ],
       [
         "80",
@@ -196,47 +196,47 @@
       ],
       [
         "81",
-        817
+        828
       ],
       [
         "82",
-        1052
+        1051
       ],
       [
         "83",
-        720
+        730
       ],
       [
         "84",
-        745
+        752
       ],
       [
         "85",
-        718
+        719
       ],
       [
         "86",
-        574
+        576
       ],
       [
         "87",
-        389
+        390
       ],
       [
         "88",
-        368
+        373
       ],
       [
         "89",
-        168
+        165
       ],
       [
         "90",
-        179
+        181
       ],
       [
         "91",
-        74
+        71
       ],
       [
         "92",
@@ -248,7 +248,7 @@
       ],
       [
         "94",
-        21
+        20
       ],
       [
         "95",
@@ -256,7 +256,7 @@
       ],
       [
         "96",
-        12
+        13
       ],
       [
         "77.5",
@@ -272,50 +272,6 @@
       ]
     ],
     "exempel": [
-      {
-        "id": "V9CsHWYBaE",
-        "metadata": {
-          "size": "PANTS-INCH-33",
-          "defects": [
-            {
-              "type": "Fläck",
-              "location": "Framsida",
-              "id": "2435863355",
-              "category": "Defekt"
-            },
-            {
-              "type": "Slitet",
-              "location": "Gren",
-              "id": "3504747345",
-              "category": "Defekt"
-            }
-          ],
-          "pantsLength": "32",
-          "color": [
-            "Blå"
-          ],
-          "fabric": "Denim",
-          "material": [
-            "Bomull"
-          ],
-          "brand": "Levi Strauss & Co",
-          "model": "501",
-          "demography": "Man",
-          "pattern": "Enfärgat",
-          "countryOfOrigin": "ID",
-          "type": "Jeans",
-          "condition": "Acceptabelt",
-          "productCode": "S40154",
-          "measurement": {
-            "waistInCm": 86,
-            "innerLegLengthInCm": 80
-          },
-          "details": [
-            "Knappar",
-            "Fickor"
-          ]
-        }
-      },
       {
         "id": "E5thtBtcKt",
         "metadata": {
@@ -457,6 +413,41 @@
             "waistInCm": 86,
             "innerLegLengthInCm": 71
           }
+        }
+      },
+      {
+        "id": "vsZoCyT8O5",
+        "metadata": {
+          "size": "PANTS-INCH-33",
+          "defects": [
+            {
+              "id": "2391515051",
+              "type": "Slitet",
+              "location": "Knä/Knän",
+              "category": "Defekt"
+            }
+          ],
+          "color": [
+            "Blå"
+          ],
+          "fabric": "Denim",
+          "material": [
+            "Bomull"
+          ],
+          "brand": "True Religion",
+          "demography": "Man",
+          "pattern": "Enfärgat",
+          "countryOfOrigin": "US",
+          "type": "Jeans",
+          "condition": "Acceptabelt",
+          "measurement": {
+            "waistInCm": 92,
+            "innerLegLengthInCm": 86
+          },
+          "details": [
+            "Knappar",
+            "Fickor"
+          ]
         }
       }
     ]
