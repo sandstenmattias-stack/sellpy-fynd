@@ -1,5 +1,5 @@
 {
-  "kord": "2026-12-10T22:41:24.494Z",
+  "kord": "2026-12-11T23:28:58.339Z",
   "prisfallExempel": [
     {
       "id": "RMuxHhZiou",
@@ -48,7 +48,7 @@
     "storlekstext": [
       [
         "PANTS-INCH-33",
-        21225
+        21158
       ]
     ],
     "byxlangd": [
@@ -70,11 +70,11 @@
       ],
       [
         "29",
-        11
+        10
       ],
       [
         "30",
-        1902
+        1900
       ],
       [
         "31",
@@ -82,15 +82,15 @@
       ],
       [
         "32",
-        7475
+        7468
       ],
       [
         "33",
-        72
+        71
       ],
       [
         "34",
-        4697
+        4678
       ],
       [
         "35",
@@ -98,7 +98,7 @@
       ],
       [
         "36",
-        470
+        467
       ],
       [
         "38",
@@ -120,7 +120,7 @@
       ],
       [
         "62",
-        6
+        5
       ],
       [
         "63",
@@ -132,11 +132,11 @@
       ],
       [
         "65",
-        32
+        31
       ],
       [
         "66",
-        40
+        38
       ],
       [
         "67",
@@ -152,11 +152,11 @@
       ],
       [
         "70",
-        170
+        171
       ],
       [
         "71",
-        165
+        164
       ],
       [
         "72",
@@ -164,47 +164,47 @@
       ],
       [
         "73",
-        273
+        271
       ],
       [
         "74",
-        399
+        397
       ],
       [
         "75",
-        552
+        549
       ],
       [
         "76",
-        633
+        634
       ],
       [
         "77",
-        646
+        648
       ],
       [
         "78",
-        836
+        832
       ],
       [
         "79",
-        660
+        655
       ],
       [
         "80",
-        1381
+        1375
       ],
       [
         "81",
-        828
+        827
       ],
       [
         "82",
-        1051
+        1052
       ],
       [
         "83",
-        730
+        727
       ],
       [
         "84",
@@ -212,35 +212,35 @@
       ],
       [
         "85",
-        719
+        715
       ],
       [
         "86",
-        576
+        574
       ],
       [
         "87",
-        390
+        387
       ],
       [
         "88",
-        373
+        374
       ],
       [
         "89",
-        165
+        168
       ],
       [
         "90",
-        181
+        180
       ],
       [
         "91",
-        71
+        69
       ],
       [
         "92",
-        52
+        51
       ],
       [
         "93",
@@ -272,41 +272,6 @@
       ]
     ],
     "exempel": [
-      {
-        "id": "E5thtBtcKt",
-        "metadata": {
-          "size": "PANTS-INCH-33",
-          "defects": [
-            {
-              "id": "3200087238",
-              "type": "Litet hål",
-              "location": "Gren",
-              "category": "Tecken på användning"
-            }
-          ],
-          "pantsLength": "32",
-          "color": [
-            "Brun"
-          ],
-          "fabric": "Denim",
-          "material": [
-            "Bomull"
-          ],
-          "brand": "Levi Strauss & Co",
-          "model": "555",
-          "demography": "Man",
-          "pattern": "Enfärgat",
-          "countryOfOrigin": "ID",
-          "pantsFit": "Relaxed",
-          "type": "Jeans",
-          "condition": "Nytt",
-          "productCode": "S110760",
-          "measurement": {
-            "waistInCm": 84,
-            "innerLegLengthInCm": 78
-          }
-        }
-      },
       {
         "id": "xlyGjKD75k",
         "metadata": {
@@ -416,38 +381,66 @@
         }
       },
       {
-        "id": "vsZoCyT8O5",
+        "id": "SEGzH4C9h1",
         "metadata": {
           "size": "PANTS-INCH-33",
           "defects": [
             {
-              "id": "2391515051",
-              "type": "Slitet",
-              "location": "Knä/Knän",
+              "type": "Smutsig",
+              "location": "Hela varan",
+              "id": "1353408649",
+              "category": "Defekt"
+            },
+            {
+              "type": "Missfärgad",
+              "location": "Hela varan",
+              "id": "1950059422",
               "category": "Defekt"
             }
           ],
+          "season": [
+            "Vår",
+            "Sommar"
+          ],
           "color": [
-            "Blå"
+            "Grå",
+            "Vit"
+          ],
+          "material": [
+            "Bomull"
+          ],
+          "brand": "Scotch & Soda",
+          "demography": "Man",
+          "pattern": "Randig",
+          "countryOfOrigin": "ID",
+          "type": "Shorts",
+          "condition": "Acceptabelt",
+          "productCode": "1001.04.81115",
+          "measurement": {
+            "waistInCm": 94
+          }
+        }
+      },
+      {
+        "id": "GfhVKALxS0",
+        "metadata": {
+          "size": "PANTS-INCH-33",
+          "color": [
+            "Brun"
           ],
           "fabric": "Denim",
           "material": [
             "Bomull"
           ],
-          "brand": "True Religion",
+          "brand": "Uniqlo U",
           "demography": "Man",
           "pattern": "Enfärgat",
-          "countryOfOrigin": "US",
           "type": "Jeans",
-          "condition": "Acceptabelt",
+          "condition": "Bra",
           "measurement": {
-            "waistInCm": 92,
-            "innerLegLengthInCm": 86
-          },
-          "details": [
-            "Knappar",
-            "Fickor"
-          ]
+            "waistInCm": 88,
+            "innerLegLengthInCm": 76
+          }
         }
       }
     ]
