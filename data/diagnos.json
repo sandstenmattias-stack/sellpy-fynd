@@ -1,5 +1,5 @@
 {
-  "kord": "2026-12-12T22:09:22.191Z",
+  "kord": "2026-12-13T21:33:52.733Z",
   "prisfallExempel": [
     {
       "id": "RMuxHhZiou",
@@ -48,7 +48,7 @@
     "storlekstext": [
       [
         "PANTS-INCH-33",
-        20985
+        20764
       ]
     ],
     "byxlangd": [
@@ -74,7 +74,7 @@
       ],
       [
         "30",
-        1890
+        1880
       ],
       [
         "31",
@@ -82,7 +82,7 @@
       ],
       [
         "32",
-        7388
+        7288
       ],
       [
         "33",
@@ -90,7 +90,7 @@
       ],
       [
         "34",
-        4629
+        4567
       ],
       [
         "35",
@@ -98,7 +98,7 @@
       ],
       [
         "36",
-        463
+        458
       ],
       [
         "38",
@@ -152,91 +152,91 @@
       ],
       [
         "70",
-        168
+        165
       ],
       [
         "71",
-        163
+        161
       ],
       [
         "72",
-        219
+        217
       ],
       [
         "73",
-        269
+        266
       ],
       [
         "74",
-        393
+        391
       ],
       [
         "75",
-        542
+        537
       ],
       [
         "76",
-        626
+        623
       ],
       [
         "77",
-        638
+        628
       ],
       [
         "78",
-        825
+        812
       ],
       [
         "79",
-        645
+        640
       ],
       [
         "80",
-        1361
+        1347
       ],
       [
         "81",
-        818
+        799
       ],
       [
         "82",
-        1036
+        1013
       ],
       [
         "83",
-        723
+        712
       ],
       [
         "84",
-        743
+        735
       ],
       [
         "85",
-        707
+        696
       ],
       [
         "86",
-        566
+        562
       ],
       [
         "87",
-        380
+        377
       ],
       [
         "88",
-        371
+        368
       ],
       [
         "89",
-        166
+        162
       ],
       [
         "90",
-        177
+        174
       ],
       [
         "91",
-        67
+        66
       ],
       [
         "92",
@@ -248,7 +248,7 @@
       ],
       [
         "94",
-        20
+        19
       ],
       [
         "95",
@@ -272,6 +272,26 @@
       ]
     ],
     "exempel": [
+      {
+        "id": "XyqjM4aufM",
+        "metadata": {
+          "size": "PANTS-INCH-33",
+          "color": [
+            "Blå"
+          ],
+          "fabric": "Denim",
+          "brand": "Nudie Jeans",
+          "demography": "Man",
+          "pattern": "Enfärgat",
+          "type": "Jeans",
+          "condition": "Bra",
+          "sizeEstimated": true,
+          "measurement": {
+            "waistInCm": 96,
+            "innerLegLengthInCm": 82
+          }
+        }
+      },
       {
         "id": "xlyGjKD75k",
         "metadata": {
@@ -345,60 +365,10 @@
         }
       },
       {
-        "id": "InDG269afU",
+        "id": "gV3kOg4Ht6",
         "metadata": {
           "size": "PANTS-INCH-33",
-          "defects": [
-            {
-              "id": "1820282448",
-              "type": "Fläck",
-              "location": "Baksida",
-              "category": "Defekt"
-            },
-            {
-              "id": "3069934070",
-              "type": "Färgförlust",
-              "location": "Hela varan",
-              "category": "Defekt"
-            },
-            {
-              "id": "2189653056",
-              "type": "Hål",
-              "location": "Baksida",
-              "category": "Defekt"
-            }
-          ],
           "pantsLength": "32",
-          "details": [
-            "Fickor",
-            "Knappar"
-          ],
-          "color": [
-            "Svart"
-          ],
-          "fabric": "Denim",
-          "material": [
-            "Bomull"
-          ],
-          "brand": "Carhartt",
-          "model": "Loose Original Fit",
-          "demography": "Man",
-          "pattern": "Enfärgat",
-          "countryOfOrigin": "US",
-          "type": "Jeans",
-          "condition": "Acceptabelt",
-          "productCode": "B01",
-          "measurement": {
-            "waistInCm": 76,
-            "innerLegLengthInCm": 79
-          }
-        }
-      },
-      {
-        "id": "9Bf9pzH2MB",
-        "metadata": {
-          "size": "PANTS-INCH-33",
-          "pantsLength": "34",
           "color": [
             "Blå"
           ],
@@ -406,15 +376,20 @@
           "material": [
             "Bomull"
           ],
-          "brand": "Nudie Jeans",
+          "brand": "Levi Strauss & Co",
+          "model": "501",
           "demography": "Man",
+          "pattern": "Enfärgat",
           "type": "Jeans",
-          "condition": "Bra",
+          "condition": "Mycket bra",
           "measurement": {
-            "waistInCm": 84,
-            "innerLegLengthInCm": 86
+            "waistInCm": 86,
+            "innerLegLengthInCm": 83
           },
-          "pattern": "Enfärgat"
+          "details": [
+            "Knappar",
+            "Fickor"
+          ]
         }
       },
       {
