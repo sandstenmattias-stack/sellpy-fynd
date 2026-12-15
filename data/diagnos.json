@@ -1,5 +1,5 @@
 {
-  "kord": "2026-12-13T21:33:52.733Z",
+  "kord": "2026-12-15T01:40:36.884Z",
   "prisfallExempel": [
     {
       "id": "RMuxHhZiou",
@@ -18,15 +18,15 @@
     {
       "id": "sfrwLgwmHc",
       "pricing": {
-        "amount": 290,
+        "amount": 285,
         "currency": "SEK"
       },
       "priceDrop_SE": {
         "oldPrice": {
-          "amount": 29500,
+          "amount": 29000,
           "currency": "SEK"
         },
-        "showUntil": 1796684824239
+        "showUntil": 1797296827994
       }
     },
     {
@@ -48,7 +48,7 @@
     "storlekstext": [
       [
         "PANTS-INCH-33",
-        20764
+        20851
       ]
     ],
     "byxlangd": [
@@ -74,7 +74,7 @@
       ],
       [
         "30",
-        1880
+        1890
       ],
       [
         "31",
@@ -82,23 +82,23 @@
       ],
       [
         "32",
-        7288
+        7341
       ],
       [
         "33",
-        70
+        71
       ],
       [
         "34",
-        4567
+        4540
       ],
       [
         "35",
-        12
+        13
       ],
       [
         "36",
-        458
+        456
       ],
       [
         "38",
@@ -116,7 +116,7 @@
       ],
       [
         "61",
-        8
+        9
       ],
       [
         "62",
@@ -140,7 +140,7 @@
       ],
       [
         "67",
-        33
+        34
       ],
       [
         "68",
@@ -148,11 +148,11 @@
       ],
       [
         "69",
-        56
+        55
       ],
       [
         "70",
-        165
+        164
       ],
       [
         "71",
@@ -160,67 +160,67 @@
       ],
       [
         "72",
-        217
+        216
       ],
       [
         "73",
-        266
+        269
       ],
       [
         "74",
-        391
+        392
       ],
       [
         "75",
-        537
+        542
       ],
       [
         "76",
-        623
-      ],
-      [
-        "77",
         628
       ],
       [
+        "77",
+        635
+      ],
+      [
         "78",
-        812
+        815
       ],
       [
         "79",
-        640
+        642
       ],
       [
         "80",
-        1347
+        1360
       ],
       [
         "81",
-        799
+        795
       ],
       [
         "82",
-        1013
+        1008
       ],
       [
         "83",
-        712
+        714
       ],
       [
         "84",
-        735
+        737
       ],
       [
         "85",
-        696
+        697
       ],
       [
         "86",
-        562
+        565
       ],
       [
         "87",
-        377
+        380
       ],
       [
         "88",
@@ -228,19 +228,19 @@
       ],
       [
         "89",
-        162
+        161
       ],
       [
         "90",
-        174
+        178
       ],
       [
         "91",
-        66
+        65
       ],
       [
         "92",
-        51
+        52
       ],
       [
         "93",
@@ -248,7 +248,7 @@
       ],
       [
         "94",
-        19
+        18
       ],
       [
         "95",
@@ -256,7 +256,7 @@
       ],
       [
         "96",
-        14
+        13
       ],
       [
         "77.5",
@@ -272,6 +272,31 @@
       ]
     ],
     "exempel": [
+      {
+        "id": "wjMf8oFLf5",
+        "metadata": {
+          "size": "PANTS-INCH-33",
+          "color": [
+            "Blå"
+          ],
+          "fabric": "Denim",
+          "material": [
+            "Bomull",
+            "Elastan"
+          ],
+          "brand": "Arket",
+          "demography": "Man",
+          "pattern": "Enfärgat",
+          "countryOfOrigin": "TR",
+          "type": "Jeans",
+          "condition": "Mycket bra",
+          "productCode": "1230532",
+          "measurement": {
+            "waistInCm": 84,
+            "innerLegLengthInCm": 80
+          }
+        }
+      },
       {
         "id": "XyqjM4aufM",
         "metadata": {
@@ -340,31 +365,6 @@
         }
       },
       {
-        "id": "wjMf8oFLf5",
-        "metadata": {
-          "size": "PANTS-INCH-33",
-          "color": [
-            "Blå"
-          ],
-          "fabric": "Denim",
-          "material": [
-            "Bomull",
-            "Elastan"
-          ],
-          "brand": "Arket",
-          "demography": "Man",
-          "pattern": "Enfärgat",
-          "countryOfOrigin": "TR",
-          "type": "Jeans",
-          "condition": "Mycket bra",
-          "productCode": "1230532",
-          "measurement": {
-            "waistInCm": 84,
-            "innerLegLengthInCm": 80
-          }
-        }
-      },
-      {
         "id": "gV3kOg4Ht6",
         "metadata": {
           "size": "PANTS-INCH-33",
@@ -393,28 +393,31 @@
         }
       },
       {
-        "id": "hd6gfYafDl",
+        "id": "WlMP1tOyRa",
         "metadata": {
           "size": "PANTS-INCH-33",
           "color": [
-            "Blå"
+            "Blå",
+            "Rosa",
+            "Flerfärgad"
           ],
           "fabric": "Denim",
-          "material": [
-            "Bomull"
-          ],
-          "brand": "Levi Strauss & Co",
-          "model": "501",
+          "brand": "Moschino Jeans",
           "demography": "Man",
           "pattern": "Övrigt",
+          "countryOfOrigin": "IT",
           "type": "Jeans",
           "condition": "Mycket bra",
           "measurement": {
-            "waistInCm": 88,
-            "innerLegLengthInCm": 77
+            "waistInCm": 84,
+            "innerLegLengthInCm": 70
           },
+          "material": [
+            "Bomull"
+          ],
           "details": [
             "Knappar",
+            "Broderi",
             "Fickor"
           ]
         }
