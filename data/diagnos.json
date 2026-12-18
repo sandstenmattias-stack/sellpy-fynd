@@ -1,5 +1,5 @@
 {
-  "kord": "2026-12-17T13:01:35.568Z",
+  "kord": "2026-12-18T12:44:13.687Z",
   "prisfallExempel": [
     {
       "id": "RMuxHhZiou",
@@ -30,17 +30,17 @@
       }
     },
     {
-      "id": "mv6IUZWBne",
+      "id": "uopRrRwwnF",
       "pricing": {
-        "amount": 160,
+        "amount": 75,
         "currency": "SEK"
       },
       "priceDrop_SE": {
         "oldPrice": {
-          "amount": 18000,
+          "amount": 8000,
           "currency": "SEK"
         },
-        "showUntil": 1797171007902
+        "showUntil": 1797638925801
       }
     }
   ],
@@ -48,7 +48,7 @@
     "storlekstext": [
       [
         "PANTS-INCH-33",
-        21269
+        21435
       ]
     ],
     "byxlangd": [
@@ -74,7 +74,7 @@
       ],
       [
         "30",
-        1948
+        1964
       ],
       [
         "31",
@@ -82,15 +82,15 @@
       ],
       [
         "32",
-        7496
+        7578
       ],
       [
         "33",
-        72
+        74
       ],
       [
         "34",
-        4621
+        4620
       ],
       [
         "35",
@@ -98,11 +98,11 @@
       ],
       [
         "36",
-        470
+        467
       ],
       [
         "38",
-        5
+        7
       ],
       [
         "40",
@@ -110,10 +110,6 @@
       ]
     ],
     "innerbenCm": [
-      [
-        "0",
-        3
-      ],
       [
         "45",
         5
@@ -124,7 +120,7 @@
       ],
       [
         "62",
-        6
+        5
       ],
       [
         "63",
@@ -136,7 +132,7 @@
       ],
       [
         "65",
-        33
+        32
       ],
       [
         "66",
@@ -144,7 +140,7 @@
       ],
       [
         "67",
-        37
+        36
       ],
       [
         "68",
@@ -156,7 +152,7 @@
       ],
       [
         "70",
-        169
+        167
       ],
       [
         "71",
@@ -164,67 +160,67 @@
       ],
       [
         "72",
-        218
+        217
       ],
       [
         "73",
-        275
+        277
       ],
       [
         "74",
-        404
+        406
       ],
       [
         "75",
-        552
+        556
       ],
       [
         "76",
-        650
-      ],
-      [
-        "77",
-        653
-      ],
-      [
-        "78",
-        832
-      ],
-      [
-        "79",
         656
       ],
       [
+        "77",
+        657
+      ],
+      [
+        "78",
+        836
+      ],
+      [
+        "79",
+        665
+      ],
+      [
         "80",
-        1387
+        1405
       ],
       [
         "81",
-        822
+        848
       ],
       [
         "82",
-        1028
+        1049
       ],
       [
         "83",
-        730
+        737
       ],
       [
         "84",
-        751
+        745
       ],
       [
         "85",
-        721
+        732
       ],
       [
         "86",
-        581
+        584
       ],
       [
         "87",
-        394
+        396
       ],
       [
         "88",
@@ -232,7 +228,7 @@
       ],
       [
         "89",
-        165
+        167
       ],
       [
         "90",
@@ -240,19 +236,19 @@
       ],
       [
         "91",
-        65
+        64
       ],
       [
         "92",
-        55
+        56
       ],
       [
         "93",
-        26
+        27
       ],
       [
         "94",
-        17
+        18
       ],
       [
         "95",
@@ -263,12 +259,16 @@
         13
       ],
       [
-        "77.5",
-        5
+        "97",
+        4
       ],
       [
         "76.5",
-        4
+        5
+      ],
+      [
+        "77.5",
+        5
       ]
     ],
     "exempel": [
@@ -341,40 +341,18 @@
         }
       },
       {
-        "id": "9Bf9pzH2MB",
-        "metadata": {
-          "size": "PANTS-INCH-33",
-          "pantsLength": "34",
-          "color": [
-            "Blå"
-          ],
-          "fabric": "Denim",
-          "material": [
-            "Bomull"
-          ],
-          "brand": "Nudie Jeans",
-          "demography": "Man",
-          "type": "Jeans",
-          "condition": "Bra",
-          "measurement": {
-            "waistInCm": 84,
-            "innerLegLengthInCm": 86
-          },
-          "pattern": "Enfärgat"
-        }
-      },
-      {
-        "id": "ihs72CBCDY",
+        "id": "2YD8M3RChb",
         "metadata": {
           "size": "PANTS-INCH-33",
           "defects": [
             {
-              "type": "Lite smutsig",
-              "location": "Sida",
-              "id": "5283088118",
-              "category": "Tecken på användning"
+              "type": "Smutsig",
+              "location": "Hela varan",
+              "id": "1213858783",
+              "category": "Defekt"
             }
           ],
+          "pantsLength": "36",
           "color": [
             "Blå"
           ],
@@ -382,15 +360,43 @@
           "material": [
             "Bomull"
           ],
-          "brand": "True Religion",
+          "brand": "Levi Strauss & Co",
+          "model": "501",
+          "demography": "Man",
+          "countryOfOrigin": "HU",
+          "type": "Jeans",
+          "condition": "Acceptabelt",
+          "productCode": "00501-0129",
+          "measurement": {
+            "waistInCm": 82,
+            "innerLegLengthInCm": 75
+          },
+          "details": [
+            "Knappar"
+          ]
+        }
+      },
+      {
+        "id": "gV3kOg4Ht6",
+        "metadata": {
+          "size": "PANTS-INCH-33",
+          "pantsLength": "32",
+          "color": [
+            "Blå"
+          ],
+          "fabric": "Denim",
+          "material": [
+            "Bomull"
+          ],
+          "brand": "Levi Strauss & Co",
+          "model": "501",
           "demography": "Man",
           "pattern": "Enfärgat",
-          "countryOfOrigin": "US",
           "type": "Jeans",
           "condition": "Mycket bra",
           "measurement": {
-            "waistInCm": 84,
-            "innerLegLengthInCm": 88
+            "waistInCm": 86,
+            "innerLegLengthInCm": 83
           },
           "details": [
             "Knappar",
