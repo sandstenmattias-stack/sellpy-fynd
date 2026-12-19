@@ -1,5 +1,5 @@
 {
-  "kord": "2026-12-18T12:44:13.687Z",
+  "kord": "2026-12-19T12:04:38.596Z",
   "prisfallExempel": [
     {
       "id": "RMuxHhZiou",
@@ -30,17 +30,17 @@
       }
     },
     {
-      "id": "uopRrRwwnF",
+      "id": "mv6IUZWBne",
       "pricing": {
-        "amount": 75,
+        "amount": 160,
         "currency": "SEK"
       },
       "priceDrop_SE": {
         "oldPrice": {
-          "amount": 8000,
+          "amount": 18000,
           "currency": "SEK"
         },
-        "showUntil": 1797638925801
+        "showUntil": 1797171007902
       }
     }
   ],
@@ -48,7 +48,7 @@
     "storlekstext": [
       [
         "PANTS-INCH-33",
-        21435
+        21433
       ]
     ],
     "byxlangd": [
@@ -82,7 +82,7 @@
       ],
       [
         "32",
-        7578
+        7564
       ],
       [
         "33",
@@ -90,7 +90,7 @@
       ],
       [
         "34",
-        4620
+        4605
       ],
       [
         "35",
@@ -98,11 +98,11 @@
       ],
       [
         "36",
-        467
+        469
       ],
       [
         "38",
-        7
+        6
       ],
       [
         "40",
@@ -132,7 +132,7 @@
       ],
       [
         "65",
-        32
+        33
       ],
       [
         "66",
@@ -144,7 +144,7 @@
       ],
       [
         "68",
-        87
+        86
       ],
       [
         "69",
@@ -152,23 +152,23 @@
       ],
       [
         "70",
-        167
+        166
       ],
       [
         "71",
-        162
+        160
       ],
       [
         "72",
-        217
+        216
       ],
       [
         "73",
-        277
+        275
       ],
       [
         "74",
-        406
+        404
       ],
       [
         "75",
@@ -176,67 +176,67 @@
       ],
       [
         "76",
-        656
+        653
       ],
       [
         "77",
-        657
+        653
       ],
       [
         "78",
-        836
+        841
       ],
       [
         "79",
-        665
+        666
       ],
       [
         "80",
-        1405
+        1406
       ],
       [
         "81",
-        848
+        852
       ],
       [
         "82",
-        1049
+        1045
       ],
       [
         "83",
-        737
+        740
       ],
       [
         "84",
-        745
+        746
       ],
       [
         "85",
-        732
+        726
       ],
       [
         "86",
-        584
+        580
       ],
       [
         "87",
-        396
+        398
       ],
       [
         "88",
-        374
+        367
       ],
       [
         "89",
-        167
+        170
       ],
       [
         "90",
-        180
+        177
       ],
       [
         "91",
-        64
+        63
       ],
       [
         "92",
@@ -244,7 +244,7 @@
       ],
       [
         "93",
-        27
+        26
       ],
       [
         "94",
@@ -252,15 +252,11 @@
       ],
       [
         "95",
-        16
+        15
       ],
       [
         "96",
         13
-      ],
-      [
-        "97",
-        4
       ],
       [
         "76.5",
@@ -269,6 +265,10 @@
       [
         "77.5",
         5
+      ],
+      [
+        "80.5",
+        4
       ]
     ],
     "exempel": [
@@ -298,23 +298,25 @@
         }
       },
       {
-        "id": "XyqjM4aufM",
+        "id": "C9IIozWixq",
         "metadata": {
           "size": "PANTS-INCH-33",
+          "pantsLength": "32",
           "color": [
-            "Blå"
+            "Vit"
           ],
-          "fabric": "Denim",
-          "brand": "Nudie Jeans",
+          "material": [
+            "Återvunnen bomull"
+          ],
+          "brand": "BDG by Urban Outfitters",
+          "model": "Y2K CARGO",
           "demography": "Man",
-          "pattern": "Enfärgat",
-          "type": "Jeans",
+          "type": "Cargobyxor",
           "condition": "Bra",
-          "sizeEstimated": true,
           "measurement": {
-            "waistInCm": 96,
-            "innerLegLengthInCm": 82
-          }
+            "waistInCm": 80
+          },
+          "pattern": "Enfärgat"
         }
       },
       {
@@ -341,62 +343,81 @@
         }
       },
       {
-        "id": "2YD8M3RChb",
+        "id": "OeOsLtalCS",
         "metadata": {
           "size": "PANTS-INCH-33",
-          "defects": [
-            {
-              "type": "Smutsig",
-              "location": "Hela varan",
-              "id": "1213858783",
-              "category": "Defekt"
-            }
+          "pantsLength": "32",
+          "season": [
+            "Vår",
+            "Höst"
           ],
-          "pantsLength": "36",
           "color": [
-            "Blå"
+            "Grön"
           ],
-          "fabric": "Denim",
-          "material": [
-            "Bomull"
-          ],
-          "brand": "Levi Strauss & Co",
-          "model": "501",
+          "brand": "G-Star Raw",
+          "model": "Alpine Pkt Modular",
           "demography": "Man",
-          "countryOfOrigin": "HU",
-          "type": "Jeans",
-          "condition": "Acceptabelt",
-          "productCode": "00501-0129",
+          "pattern": "Enfärgat",
+          "countryOfOrigin": "CN",
+          "pantsFit": "Relaxed",
+          "type": "Cargobyxor",
+          "condition": "Mycket bra",
+          "productCode": "D18964-C183-723",
           "measurement": {
-            "waistInCm": 82,
-            "innerLegLengthInCm": 75
+            "waistInCm": 84
           },
           "details": [
-            "Knappar"
+            "Fickor",
+            "Dragkedjor"
           ]
         }
       },
       {
-        "id": "gV3kOg4Ht6",
+        "id": "XOZ8T18PKK",
         "metadata": {
           "size": "PANTS-INCH-33",
-          "pantsLength": "32",
+          "defects": [
+            {
+              "type": "Lite smutsig",
+              "location": "Ben",
+              "id": "2623719489",
+              "category": "Tecken på användning"
+            },
+            {
+              "type": "Slitet",
+              "location": "Gren",
+              "id": "4507074446",
+              "category": "Defekt"
+            },
+            {
+              "type": "Lätt slitet",
+              "location": "Baksida",
+              "id": "4299363481",
+              "category": "Tecken på användning"
+            }
+          ],
+          "pantsLength": "34",
           "color": [
             "Blå"
           ],
           "fabric": "Denim",
           "material": [
-            "Bomull"
+            "Bomull",
+            "Elastan",
+            "Polyester"
           ],
           "brand": "Levi Strauss & Co",
-          "model": "501",
+          "model": "511",
           "demography": "Man",
           "pattern": "Enfärgat",
+          "countryOfOrigin": "ID",
+          "pantsFit": "Slim",
           "type": "Jeans",
-          "condition": "Mycket bra",
+          "condition": "Acceptabelt",
+          "productCode": "540181",
           "measurement": {
             "waistInCm": 86,
-            "innerLegLengthInCm": 83
+            "innerLegLengthInCm": 79
           },
           "details": [
             "Knappar",
