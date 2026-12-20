@@ -1,6 +1,20 @@
 {
-  "kord": "2026-12-19T12:04:38.596Z",
+  "kord": "2026-12-20T12:13:46.827Z",
   "prisfallExempel": [
+    {
+      "id": "pbChB7GcBW",
+      "pricing": {
+        "amount": 90,
+        "currency": "SEK"
+      },
+      "priceDrop_SE": {
+        "oldPrice": {
+          "amount": 11000,
+          "currency": "SEK"
+        },
+        "showUntil": 1797831404811
+      }
+    },
     {
       "id": "RMuxHhZiou",
       "pricing": {
@@ -16,31 +30,17 @@
       }
     },
     {
-      "id": "sfrwLgwmHc",
+      "id": "eibGBENuve",
       "pricing": {
-        "amount": 285,
+        "amount": 290,
         "currency": "SEK"
       },
       "priceDrop_SE": {
         "oldPrice": {
-          "amount": 29000,
+          "amount": 32000,
           "currency": "SEK"
         },
-        "showUntil": 1797296827994
-      }
-    },
-    {
-      "id": "mv6IUZWBne",
-      "pricing": {
-        "amount": 160,
-        "currency": "SEK"
-      },
-      "priceDrop_SE": {
-        "oldPrice": {
-          "amount": 18000,
-          "currency": "SEK"
-        },
-        "showUntil": 1797171007902
+        "showUntil": 1797777335813
       }
     }
   ],
@@ -48,7 +48,7 @@
     "storlekstext": [
       [
         "PANTS-INCH-33",
-        21433
+        21329
       ]
     ],
     "byxlangd": [
@@ -74,7 +74,7 @@
       ],
       [
         "30",
-        1964
+        1947
       ],
       [
         "31",
@@ -82,23 +82,23 @@
       ],
       [
         "32",
-        7564
+        7531
       ],
       [
         "33",
-        74
+        70
       ],
       [
         "34",
-        4605
+        4585
       ],
       [
         "35",
-        15
+        14
       ],
       [
         "36",
-        469
+        468
       ],
       [
         "38",
@@ -140,11 +140,11 @@
       ],
       [
         "67",
-        36
+        35
       ],
       [
         "68",
-        86
+        85
       ],
       [
         "69",
@@ -152,7 +152,7 @@
       ],
       [
         "70",
-        166
+        162
       ],
       [
         "71",
@@ -164,7 +164,7 @@
       ],
       [
         "73",
-        275
+        273
       ],
       [
         "74",
@@ -172,59 +172,59 @@
       ],
       [
         "75",
-        556
+        553
       ],
       [
         "76",
-        653
+        650
       ],
       [
         "77",
-        653
+        648
       ],
       [
         "78",
-        841
+        834
       ],
       [
         "79",
-        666
+        659
       ],
       [
         "80",
-        1406
+        1402
       ],
       [
         "81",
-        852
+        847
       ],
       [
         "82",
-        1045
+        1040
       ],
       [
         "83",
-        740
+        735
       ],
       [
         "84",
-        746
+        745
       ],
       [
         "85",
-        726
+        724
       ],
       [
         "86",
-        580
+        575
       ],
       [
         "87",
-        398
+        395
       ],
       [
         "88",
-        367
+        366
       ],
       [
         "89",
@@ -232,7 +232,7 @@
       ],
       [
         "90",
-        177
+        176
       ],
       [
         "91",
@@ -256,7 +256,7 @@
       ],
       [
         "96",
-        13
+        12
       ],
       [
         "76.5",
@@ -272,76 +272,6 @@
       ]
     ],
     "exempel": [
-      {
-        "id": "wjMf8oFLf5",
-        "metadata": {
-          "size": "PANTS-INCH-33",
-          "color": [
-            "Blå"
-          ],
-          "fabric": "Denim",
-          "material": [
-            "Bomull",
-            "Elastan"
-          ],
-          "brand": "Arket",
-          "demography": "Man",
-          "pattern": "Enfärgat",
-          "countryOfOrigin": "TR",
-          "type": "Jeans",
-          "condition": "Mycket bra",
-          "productCode": "1230532",
-          "measurement": {
-            "waistInCm": 84,
-            "innerLegLengthInCm": 80
-          }
-        }
-      },
-      {
-        "id": "C9IIozWixq",
-        "metadata": {
-          "size": "PANTS-INCH-33",
-          "pantsLength": "32",
-          "color": [
-            "Vit"
-          ],
-          "material": [
-            "Återvunnen bomull"
-          ],
-          "brand": "BDG by Urban Outfitters",
-          "model": "Y2K CARGO",
-          "demography": "Man",
-          "type": "Cargobyxor",
-          "condition": "Bra",
-          "measurement": {
-            "waistInCm": 80
-          },
-          "pattern": "Enfärgat"
-        }
-      },
-      {
-        "id": "FJJiy1zWgL",
-        "metadata": {
-          "size": "PANTS-INCH-33",
-          "color": [
-            "Blå"
-          ],
-          "fabric": "Denim",
-          "material": [
-            "Ekologisk bomull"
-          ],
-          "brand": "Asket",
-          "model": "THE LOOSE JEANS",
-          "demography": "Man",
-          "type": "Jeans",
-          "condition": "Mycket bra",
-          "measurement": {
-            "waistInCm": 90,
-            "innerLegLengthInCm": 79
-          },
-          "pattern": "Enfärgat"
-        }
-      },
       {
         "id": "OeOsLtalCS",
         "metadata": {
@@ -373,56 +303,135 @@
         }
       },
       {
-        "id": "XOZ8T18PKK",
+        "id": "VdEo3WGowj",
         "metadata": {
           "size": "PANTS-INCH-33",
-          "defects": [
-            {
-              "type": "Lite smutsig",
-              "location": "Ben",
-              "id": "2623719489",
-              "category": "Tecken på användning"
-            },
-            {
-              "type": "Slitet",
-              "location": "Gren",
-              "id": "4507074446",
-              "category": "Defekt"
-            },
-            {
-              "type": "Lätt slitet",
-              "location": "Baksida",
-              "id": "4299363481",
-              "category": "Tecken på användning"
-            }
+          "details": [
+            "Knappar",
+            "Fickor"
           ],
-          "pantsLength": "34",
+          "season": [
+            "Höst",
+            "Vinter"
+          ],
+          "color": [
+            "Grå",
+            "Vit"
+          ],
+          "fabric": "Denim",
+          "material": [
+            "Lyocell",
+            "Polyester"
+          ],
+          "brand": "H&M ATELIER",
+          "model": "Atelier",
+          "productId": "1277503",
+          "demography": "Man",
+          "pattern": "Enfärgat",
+          "countryOfOrigin": "CN",
+          "type": "Jeans",
+          "condition": "Mycket bra",
+          "sizeEstimated": true,
+          "productCode": "1277503 1",
+          "measurement": {
+            "waistInCm": 90,
+            "innerLegLengthInCm": 83
+          }
+        }
+      },
+      {
+        "id": "DO46UFSaUe",
+        "metadata": {
+          "size": "PANTS-INCH-33",
+          "pantsLength": "32",
           "color": [
             "Blå"
           ],
           "fabric": "Denim",
-          "material": [
-            "Bomull",
-            "Elastan",
-            "Polyester"
-          ],
-          "brand": "Levi Strauss & Co",
-          "model": "511",
+          "brand": "Morris",
           "demography": "Man",
           "pattern": "Enfärgat",
-          "countryOfOrigin": "ID",
           "pantsFit": "Slim",
           "type": "Jeans",
-          "condition": "Acceptabelt",
-          "productCode": "540181",
+          "condition": "Mycket bra",
           "measurement": {
-            "waistInCm": 86,
-            "innerLegLengthInCm": 79
+            "waistInCm": 88,
+            "innerLegLengthInCm": 80
           },
           "details": [
             "Knappar",
             "Fickor"
           ]
+        }
+      },
+      {
+        "id": "gV3kOg4Ht6",
+        "metadata": {
+          "size": "PANTS-INCH-33",
+          "pantsLength": "32",
+          "color": [
+            "Blå"
+          ],
+          "fabric": "Denim",
+          "material": [
+            "Bomull"
+          ],
+          "brand": "Levi Strauss & Co",
+          "model": "501",
+          "demography": "Man",
+          "pattern": "Enfärgat",
+          "type": "Jeans",
+          "condition": "Mycket bra",
+          "measurement": {
+            "waistInCm": 86,
+            "innerLegLengthInCm": 83
+          },
+          "details": [
+            "Knappar",
+            "Fickor"
+          ]
+        }
+      },
+      {
+        "id": "CS3K9R3IWo",
+        "metadata": {
+          "size": "PANTS-INCH-33",
+          "defects": [
+            {
+              "type": "Avklippt",
+              "location": "Ben",
+              "id": "3020386256",
+              "category": "Alteration"
+            },
+            {
+              "type": "Liten del saknas",
+              "location": "Baksida",
+              "id": "3509962267",
+              "category": "Tecken på användning"
+            }
+          ],
+          "season": [
+            "Vår",
+            "Sommar"
+          ],
+          "color": [
+            "Blå"
+          ],
+          "fabric": "Denim",
+          "material": [
+            "Bomull"
+          ],
+          "brand": "Rock Revival",
+          "model": "Anthony",
+          "demography": "Man",
+          "pattern": "Övrigt",
+          "countryOfOrigin": "CN",
+          "type": "Jeansshorts",
+          "condition": "Acceptabelt",
+          "productCode": "RRJ8628-4",
+          "measurement": {
+            "waistInCm": 96
+          }
         }
       }
     ]
