@@ -1,5 +1,5 @@
 {
-  "kord": "2026-12-20T12:13:46.827Z",
+  "kord": "2026-12-21T15:17:33.812Z",
   "prisfallExempel": [
     {
       "id": "pbChB7GcBW",
@@ -66,7 +66,7 @@
       ],
       [
         "28",
-        25
+        26
       ],
       [
         "29",
@@ -74,15 +74,15 @@
       ],
       [
         "30",
-        1947
+        1950
       ],
       [
         "31",
-        25
+        26
       ],
       [
         "32",
-        7531
+        7521
       ],
       [
         "33",
@@ -90,7 +90,7 @@
       ],
       [
         "34",
-        4585
+        4594
       ],
       [
         "35",
@@ -98,11 +98,11 @@
       ],
       [
         "36",
-        468
+        465
       ],
       [
         "38",
-        6
+        7
       ],
       [
         "40",
@@ -128,7 +128,7 @@
       ],
       [
         "64",
-        19
+        18
       ],
       [
         "65",
@@ -136,11 +136,11 @@
       ],
       [
         "66",
-        40
+        39
       ],
       [
         "67",
-        35
+        36
       ],
       [
         "68",
@@ -152,23 +152,23 @@
       ],
       [
         "70",
-        162
+        165
       ],
       [
         "71",
-        160
+        159
       ],
       [
         "72",
-        216
+        214
       ],
       [
         "73",
-        273
+        272
       ],
       [
         "74",
-        404
+        407
       ],
       [
         "75",
@@ -176,83 +176,83 @@
       ],
       [
         "76",
-        650
+        651
       ],
       [
         "77",
-        648
+        645
       ],
       [
         "78",
-        834
+        836
       ],
       [
         "79",
-        659
+        658
       ],
       [
         "80",
-        1402
+        1404
       ],
       [
         "81",
-        847
+        850
       ],
       [
         "82",
-        1040
+        1039
       ],
       [
         "83",
-        735
+        740
       ],
       [
         "84",
-        745
+        754
       ],
       [
         "85",
-        724
+        728
       ],
       [
         "86",
-        575
+        574
       ],
       [
         "87",
-        395
+        394
       ],
       [
         "88",
-        366
+        370
       ],
       [
         "89",
-        170
+        171
       ],
       [
         "90",
-        176
+        172
       ],
       [
         "91",
-        63
+        62
       ],
       [
         "92",
-        56
+        59
       ],
       [
         "93",
-        26
+        25
       ],
       [
         "94",
-        18
+        19
       ],
       [
         "95",
-        15
+        14
       ],
       [
         "96",
@@ -264,7 +264,7 @@
       ],
       [
         "77.5",
-        5
+        4
       ],
       [
         "80.5",
@@ -272,6 +272,56 @@
       ]
     ],
     "exempel": [
+      {
+        "id": "InDG269afU",
+        "metadata": {
+          "size": "PANTS-INCH-33",
+          "defects": [
+            {
+              "id": "1820282448",
+              "type": "Fläck",
+              "location": "Baksida",
+              "category": "Defekt"
+            },
+            {
+              "id": "3069934070",
+              "type": "Färgförlust",
+              "location": "Hela varan",
+              "category": "Defekt"
+            },
+            {
+              "id": "2189653056",
+              "type": "Hål",
+              "location": "Baksida",
+              "category": "Defekt"
+            }
+          ],
+          "pantsLength": "32",
+          "details": [
+            "Fickor",
+            "Knappar"
+          ],
+          "color": [
+            "Svart"
+          ],
+          "fabric": "Denim",
+          "material": [
+            "Bomull"
+          ],
+          "brand": "Carhartt",
+          "model": "Loose Original Fit",
+          "demography": "Man",
+          "pattern": "Enfärgat",
+          "countryOfOrigin": "US",
+          "type": "Jeans",
+          "condition": "Acceptabelt",
+          "productCode": "B01",
+          "measurement": {
+            "waistInCm": 76,
+            "innerLegLengthInCm": 79
+          }
+        }
+      },
       {
         "id": "OeOsLtalCS",
         "metadata": {
@@ -299,6 +349,42 @@
           "details": [
             "Fickor",
             "Dragkedjor"
+          ]
+        }
+      },
+      {
+        "id": "2YD8M3RChb",
+        "metadata": {
+          "size": "PANTS-INCH-33",
+          "defects": [
+            {
+              "type": "Smutsig",
+              "location": "Hela varan",
+              "id": "1213858783",
+              "category": "Defekt"
+            }
+          ],
+          "pantsLength": "36",
+          "color": [
+            "Blå"
+          ],
+          "fabric": "Denim",
+          "material": [
+            "Bomull"
+          ],
+          "brand": "Levi Strauss & Co",
+          "model": "501",
+          "demography": "Man",
+          "countryOfOrigin": "HU",
+          "type": "Jeans",
+          "condition": "Acceptabelt",
+          "productCode": "00501-0129",
+          "measurement": {
+            "waistInCm": 82,
+            "innerLegLengthInCm": 75
+          },
+          "details": [
+            "Knappar"
           ]
         }
       },
@@ -340,31 +426,6 @@
         }
       },
       {
-        "id": "DO46UFSaUe",
-        "metadata": {
-          "size": "PANTS-INCH-33",
-          "pantsLength": "32",
-          "color": [
-            "Blå"
-          ],
-          "fabric": "Denim",
-          "brand": "Morris",
-          "demography": "Man",
-          "pattern": "Enfärgat",
-          "pantsFit": "Slim",
-          "type": "Jeans",
-          "condition": "Mycket bra",
-          "measurement": {
-            "waistInCm": 88,
-            "innerLegLengthInCm": 80
-          },
-          "details": [
-            "Knappar",
-            "Fickor"
-          ]
-        }
-      },
-      {
         "id": "gV3kOg4Ht6",
         "metadata": {
           "size": "PANTS-INCH-33",
@@ -390,48 +451,6 @@
             "Knappar",
             "Fickor"
           ]
-        }
-      },
-      {
-        "id": "CS3K9R3IWo",
-        "metadata": {
-          "size": "PANTS-INCH-33",
-          "defects": [
-            {
-              "type": "Avklippt",
-              "location": "Ben",
-              "id": "3020386256",
-              "category": "Alteration"
-            },
-            {
-              "type": "Liten del saknas",
-              "location": "Baksida",
-              "id": "3509962267",
-              "category": "Tecken på användning"
-            }
-          ],
-          "season": [
-            "Vår",
-            "Sommar"
-          ],
-          "color": [
-            "Blå"
-          ],
-          "fabric": "Denim",
-          "material": [
-            "Bomull"
-          ],
-          "brand": "Rock Revival",
-          "model": "Anthony",
-          "demography": "Man",
-          "pattern": "Övrigt",
-          "countryOfOrigin": "CN",
-          "type": "Jeansshorts",
-          "condition": "Acceptabelt",
-          "productCode": "RRJ8628-4",
-          "measurement": {
-            "waistInCm": 96
-          }
         }
       }
     ]
