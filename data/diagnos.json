@@ -1,5 +1,5 @@
 {
-  "kord": "2026-12-21T15:17:33.812Z",
+  "kord": "2026-12-22T13:59:08.318Z",
   "prisfallExempel": [
     {
       "id": "pbChB7GcBW",
@@ -48,7 +48,7 @@
     "storlekstext": [
       [
         "PANTS-INCH-33",
-        21329
+        21366
       ]
     ],
     "byxlangd": [
@@ -74,15 +74,15 @@
       ],
       [
         "30",
-        1950
+        1949
       ],
       [
         "31",
-        26
+        25
       ],
       [
         "32",
-        7521
+        7531
       ],
       [
         "33",
@@ -94,15 +94,15 @@
       ],
       [
         "35",
-        14
+        15
       ],
       [
         "36",
-        465
+        461
       ],
       [
         "38",
-        7
+        6
       ],
       [
         "40",
@@ -120,7 +120,7 @@
       ],
       [
         "62",
-        5
+        6
       ],
       [
         "63",
@@ -128,23 +128,23 @@
       ],
       [
         "64",
-        18
+        19
       ],
       [
         "65",
-        33
+        34
       ],
       [
         "66",
-        39
+        40
       ],
       [
         "67",
-        36
+        35
       ],
       [
         "68",
-        85
+        84
       ],
       [
         "69",
@@ -152,15 +152,15 @@
       ],
       [
         "70",
-        165
+        166
       ],
       [
         "71",
-        159
+        157
       ],
       [
         "72",
-        214
+        213
       ],
       [
         "73",
@@ -172,75 +172,75 @@
       ],
       [
         "75",
-        553
+        550
       ],
       [
         "76",
-        651
+        656
       ],
       [
         "77",
-        645
+        656
       ],
       [
         "78",
-        836
+        834
       ],
       [
         "79",
-        658
+        665
       ],
       [
         "80",
-        1404
+        1399
       ],
       [
         "81",
-        850
+        853
       ],
       [
         "82",
-        1039
+        1042
       ],
       [
         "83",
-        740
+        741
       ],
       [
         "84",
-        754
+        758
       ],
       [
         "85",
-        728
+        729
       ],
       [
         "86",
-        574
+        571
       ],
       [
         "87",
-        394
+        401
       ],
       [
         "88",
-        370
+        374
       ],
       [
         "89",
-        171
+        168
       ],
       [
         "90",
-        172
+        173
       ],
       [
         "91",
-        62
+        61
       ],
       [
         "92",
-        59
+        61
       ],
       [
         "93",
@@ -272,86 +272,6 @@
       ]
     ],
     "exempel": [
-      {
-        "id": "InDG269afU",
-        "metadata": {
-          "size": "PANTS-INCH-33",
-          "defects": [
-            {
-              "id": "1820282448",
-              "type": "Fläck",
-              "location": "Baksida",
-              "category": "Defekt"
-            },
-            {
-              "id": "3069934070",
-              "type": "Färgförlust",
-              "location": "Hela varan",
-              "category": "Defekt"
-            },
-            {
-              "id": "2189653056",
-              "type": "Hål",
-              "location": "Baksida",
-              "category": "Defekt"
-            }
-          ],
-          "pantsLength": "32",
-          "details": [
-            "Fickor",
-            "Knappar"
-          ],
-          "color": [
-            "Svart"
-          ],
-          "fabric": "Denim",
-          "material": [
-            "Bomull"
-          ],
-          "brand": "Carhartt",
-          "model": "Loose Original Fit",
-          "demography": "Man",
-          "pattern": "Enfärgat",
-          "countryOfOrigin": "US",
-          "type": "Jeans",
-          "condition": "Acceptabelt",
-          "productCode": "B01",
-          "measurement": {
-            "waistInCm": 76,
-            "innerLegLengthInCm": 79
-          }
-        }
-      },
-      {
-        "id": "OeOsLtalCS",
-        "metadata": {
-          "size": "PANTS-INCH-33",
-          "pantsLength": "32",
-          "season": [
-            "Vår",
-            "Höst"
-          ],
-          "color": [
-            "Grön"
-          ],
-          "brand": "G-Star Raw",
-          "model": "Alpine Pkt Modular",
-          "demography": "Man",
-          "pattern": "Enfärgat",
-          "countryOfOrigin": "CN",
-          "pantsFit": "Relaxed",
-          "type": "Cargobyxor",
-          "condition": "Mycket bra",
-          "productCode": "D18964-C183-723",
-          "measurement": {
-            "waistInCm": 84
-          },
-          "details": [
-            "Fickor",
-            "Dragkedjor"
-          ]
-        }
-      },
       {
         "id": "2YD8M3RChb",
         "metadata": {
@@ -426,10 +346,10 @@
         }
       },
       {
-        "id": "gV3kOg4Ht6",
+        "id": "9Bf9pzH2MB",
         "metadata": {
           "size": "PANTS-INCH-33",
-          "pantsLength": "32",
+          "pantsLength": "34",
           "color": [
             "Blå"
           ],
@@ -437,20 +357,107 @@
           "material": [
             "Bomull"
           ],
-          "brand": "Levi Strauss & Co",
-          "model": "501",
+          "brand": "Nudie Jeans",
+          "demography": "Man",
+          "type": "Jeans",
+          "condition": "Bra",
+          "measurement": {
+            "waistInCm": 84,
+            "innerLegLengthInCm": 86
+          },
+          "pattern": "Enfärgat"
+        }
+      },
+      {
+        "id": "InDG269afU",
+        "metadata": {
+          "size": "PANTS-INCH-33",
+          "defects": [
+            {
+              "id": "1820282448",
+              "type": "Fläck",
+              "location": "Baksida",
+              "category": "Defekt"
+            },
+            {
+              "id": "3069934070",
+              "type": "Färgförlust",
+              "location": "Hela varan",
+              "category": "Defekt"
+            },
+            {
+              "id": "2189653056",
+              "type": "Hål",
+              "location": "Baksida",
+              "category": "Defekt"
+            }
+          ],
+          "pantsLength": "32",
+          "details": [
+            "Fickor",
+            "Knappar"
+          ],
+          "color": [
+            "Svart"
+          ],
+          "fabric": "Denim",
+          "material": [
+            "Bomull"
+          ],
+          "brand": "Carhartt",
+          "model": "Loose Original Fit",
           "demography": "Man",
           "pattern": "Enfärgat",
+          "countryOfOrigin": "US",
           "type": "Jeans",
-          "condition": "Mycket bra",
+          "condition": "Acceptabelt",
+          "productCode": "B01",
           "measurement": {
-            "waistInCm": 86,
-            "innerLegLengthInCm": 83
-          },
-          "details": [
-            "Knappar",
-            "Fickor"
-          ]
+            "waistInCm": 76,
+            "innerLegLengthInCm": 79
+          }
+        }
+      },
+      {
+        "id": "CS3K9R3IWo",
+        "metadata": {
+          "size": "PANTS-INCH-33",
+          "defects": [
+            {
+              "type": "Avklippt",
+              "location": "Ben",
+              "id": "3020386256",
+              "category": "Alteration"
+            },
+            {
+              "type": "Liten del saknas",
+              "location": "Baksida",
+              "id": "3509962267",
+              "category": "Tecken på användning"
+            }
+          ],
+          "season": [
+            "Vår",
+            "Sommar"
+          ],
+          "color": [
+            "Blå"
+          ],
+          "fabric": "Denim",
+          "material": [
+            "Bomull"
+          ],
+          "brand": "Rock Revival",
+          "model": "Anthony",
+          "demography": "Man",
+          "pattern": "Övrigt",
+          "countryOfOrigin": "CN",
+          "type": "Jeansshorts",
+          "condition": "Acceptabelt",
+          "productCode": "RRJ8628-4",
+          "measurement": {
+            "waistInCm": 96
+          }
         }
       }
     ]
