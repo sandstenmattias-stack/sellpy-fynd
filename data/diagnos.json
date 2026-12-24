@@ -1,6 +1,20 @@
 {
-  "kord": "2026-12-23T13:46:57.880Z",
+  "kord": "2026-12-24T13:51:31.383Z",
   "prisfallExempel": [
+    {
+      "id": "kyfMFL0SwA",
+      "pricing": {
+        "amount": 80,
+        "currency": "SEK"
+      },
+      "priceDrop_SE": {
+        "oldPrice": {
+          "amount": 8500,
+          "currency": "SEK"
+        },
+        "showUntil": 1798166613949
+      }
+    },
     {
       "id": "pbChB7GcBW",
       "pricing": {
@@ -28,27 +42,13 @@
         },
         "showUntil": 1796930766965
       }
-    },
-    {
-      "id": "FC6jdRNUwA",
-      "pricing": {
-        "amount": 90,
-        "currency": "SEK"
-      },
-      "priceDrop_SE": {
-        "oldPrice": {
-          "amount": 11000,
-          "currency": "SEK"
-        },
-        "showUntil": 1798040572771
-      }
     }
   ],
   "byxor": {
     "storlekstext": [
       [
         "PANTS-INCH-33",
-        21497
+        21415
       ]
     ],
     "byxlangd": [
@@ -62,11 +62,11 @@
       ],
       [
         "27",
-        2
+        1
       ],
       [
         "28",
-        26
+        25
       ],
       [
         "29",
@@ -74,7 +74,7 @@
       ],
       [
         "30",
-        1946
+        1937
       ],
       [
         "31",
@@ -82,15 +82,15 @@
       ],
       [
         "32",
-        7600
+        7575
       ],
       [
         "33",
-        69
+        68
       ],
       [
         "34",
-        4616
+        4598
       ],
       [
         "35",
@@ -98,7 +98,7 @@
       ],
       [
         "36",
-        475
+        471
       ],
       [
         "38",
@@ -136,7 +136,7 @@
       ],
       [
         "66",
-        38
+        37
       ],
       [
         "67",
@@ -144,7 +144,7 @@
       ],
       [
         "68",
-        82
+        83
       ],
       [
         "69",
@@ -152,7 +152,7 @@
       ],
       [
         "70",
-        164
+        163
       ],
       [
         "71",
@@ -160,87 +160,87 @@
       ],
       [
         "72",
-        215
+        214
       ],
       [
         "73",
-        269
+        268
       ],
       [
         "74",
-        410
+        407
       ],
       [
         "75",
-        548
+        550
       ],
       [
         "76",
-        660
+        656
       ],
       [
         "77",
-        655
+        654
       ],
       [
         "78",
-        835
+        832
       ],
       [
         "79",
-        675
+        669
       ],
       [
         "80",
-        1412
+        1401
       ],
       [
         "81",
-        853
+        852
       ],
       [
         "82",
-        1068
+        1066
       ],
       [
         "83",
-        750
+        748
       ],
       [
         "84",
-        759
+        758
       ],
       [
         "85",
-        737
+        736
       ],
       [
         "86",
-        574
+        572
       ],
       [
         "87",
-        404
+        400
       ],
       [
         "88",
-        380
+        378
       ],
       [
         "89",
-        171
+        172
       ],
       [
         "90",
-        175
+        171
       ],
       [
         "91",
-        63
+        62
       ],
       [
         "92",
-        63
+        62
       ],
       [
         "93",
@@ -273,103 +273,33 @@
     ],
     "exempel": [
       {
-        "id": "11WcM6k8ar",
+        "id": "OeOsLtalCS",
         "metadata": {
           "size": "PANTS-INCH-33",
-          "pantsLength": "34",
+          "pantsLength": "32",
+          "season": [
+            "Vår",
+            "Höst"
+          ],
           "color": [
-            "Blå"
+            "Grön"
           ],
-          "fabric": "Denim",
-          "material": [
-            "Bomull"
-          ],
-          "brand": "Meltin'Pot",
-          "model": "R1",
+          "brand": "G-Star Raw",
+          "model": "Alpine Pkt Modular",
           "demography": "Man",
           "pattern": "Enfärgat",
-          "type": "Jeans",
+          "countryOfOrigin": "CN",
+          "pantsFit": "Relaxed",
+          "type": "Cargobyxor",
           "condition": "Mycket bra",
+          "productCode": "D18964-C183-723",
           "measurement": {
-            "waistInCm": 92,
-            "innerLegLengthInCm": 87
+            "waistInCm": 84
           },
-          "details": [
-            "Fickor"
-          ]
-        }
-      },
-      {
-        "id": "9Bf9pzH2MB",
-        "metadata": {
-          "size": "PANTS-INCH-33",
-          "pantsLength": "34",
-          "color": [
-            "Blå"
-          ],
-          "fabric": "Denim",
-          "material": [
-            "Bomull"
-          ],
-          "brand": "Nudie Jeans",
-          "demography": "Man",
-          "type": "Jeans",
-          "condition": "Bra",
-          "measurement": {
-            "waistInCm": 84,
-            "innerLegLengthInCm": 86
-          },
-          "pattern": "Enfärgat"
-        }
-      },
-      {
-        "id": "InDG269afU",
-        "metadata": {
-          "size": "PANTS-INCH-33",
-          "defects": [
-            {
-              "id": "1820282448",
-              "type": "Fläck",
-              "location": "Baksida",
-              "category": "Defekt"
-            },
-            {
-              "id": "3069934070",
-              "type": "Färgförlust",
-              "location": "Hela varan",
-              "category": "Defekt"
-            },
-            {
-              "id": "2189653056",
-              "type": "Hål",
-              "location": "Baksida",
-              "category": "Defekt"
-            }
-          ],
-          "pantsLength": "32",
           "details": [
             "Fickor",
-            "Knappar"
-          ],
-          "color": [
-            "Svart"
-          ],
-          "fabric": "Denim",
-          "material": [
-            "Bomull"
-          ],
-          "brand": "Carhartt",
-          "model": "Loose Original Fit",
-          "demography": "Man",
-          "pattern": "Enfärgat",
-          "countryOfOrigin": "US",
-          "type": "Jeans",
-          "condition": "Acceptabelt",
-          "productCode": "B01",
-          "measurement": {
-            "waistInCm": 76,
-            "innerLegLengthInCm": 79
-          }
+            "Dragkedjor"
+          ]
         }
       },
       {
@@ -408,32 +338,81 @@
         }
       },
       {
-        "id": "OeOsLtalCS",
+        "id": "haDHMa30Ld",
         "metadata": {
           "size": "PANTS-INCH-33",
-          "pantsLength": "32",
+          "color": [
+            "Blå"
+          ],
+          "fabric": "Denim",
+          "material": [
+            "Bomull",
+            "Skinn"
+          ],
+          "brand": "Momotaro",
+          "demography": "Man",
+          "pattern": "Enfärgat",
+          "type": "Jeans",
+          "condition": "Mycket bra",
+          "measurement": {
+            "waistInCm": 82,
+            "innerLegLengthInCm": 90
+          }
+        }
+      },
+      {
+        "id": "wjMf8oFLf5",
+        "metadata": {
+          "size": "PANTS-INCH-33",
+          "color": [
+            "Blå"
+          ],
+          "fabric": "Denim",
+          "material": [
+            "Bomull",
+            "Elastan"
+          ],
+          "brand": "Arket",
+          "demography": "Man",
+          "pattern": "Enfärgat",
+          "countryOfOrigin": "TR",
+          "type": "Jeans",
+          "condition": "Mycket bra",
+          "productCode": "1230532",
+          "measurement": {
+            "waistInCm": 84,
+            "innerLegLengthInCm": 80
+          }
+        }
+      },
+      {
+        "id": "S7lZXRbViC",
+        "metadata": {
+          "size": "PANTS-INCH-33",
           "season": [
-            "Vår",
-            "Höst"
+            "Höst",
+            "Vinter"
           ],
           "color": [
             "Grön"
           ],
-          "brand": "G-Star Raw",
-          "model": "Alpine Pkt Modular",
+          "fabric": "Manchester",
+          "material": [
+            "Bomull",
+            "Polyester"
+          ],
+          "brand": "Diesel",
           "demography": "Man",
           "pattern": "Enfärgat",
-          "countryOfOrigin": "CN",
-          "pantsFit": "Relaxed",
-          "type": "Cargobyxor",
+          "countryOfOrigin": "MA",
+          "type": "Manchesterbyxor",
           "condition": "Mycket bra",
-          "productCode": "D18964-C183-723",
           "measurement": {
-            "waistInCm": 84
+            "waistInCm": 76
           },
           "details": [
-            "Fickor",
-            "Dragkedjor"
+            "Knappar",
+            "Fickor"
           ]
         }
       }
