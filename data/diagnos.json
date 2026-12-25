@@ -1,5 +1,5 @@
 {
-  "kord": "2026-12-24T13:51:31.383Z",
+  "kord": "2026-12-25T13:44:58.361Z",
   "prisfallExempel": [
     {
       "id": "kyfMFL0SwA",
@@ -48,7 +48,7 @@
     "storlekstext": [
       [
         "PANTS-INCH-33",
-        21415
+        21259
       ]
     ],
     "byxlangd": [
@@ -74,7 +74,7 @@
       ],
       [
         "30",
-        1937
+        1929
       ],
       [
         "31",
@@ -82,7 +82,7 @@
       ],
       [
         "32",
-        7575
+        7530
       ],
       [
         "33",
@@ -90,7 +90,7 @@
       ],
       [
         "34",
-        4598
+        4537
       ],
       [
         "35",
@@ -98,7 +98,7 @@
       ],
       [
         "36",
-        471
+        462
       ],
       [
         "38",
@@ -106,7 +106,7 @@
       ],
       [
         "40",
-        2
+        1
       ]
     ],
     "innerbenCm": [
@@ -136,7 +136,7 @@
       ],
       [
         "66",
-        37
+        36
       ],
       [
         "67",
@@ -152,7 +152,7 @@
       ],
       [
         "70",
-        163
+        162
       ],
       [
         "71",
@@ -160,11 +160,11 @@
       ],
       [
         "72",
-        214
+        210
       ],
       [
         "73",
-        268
+        266
       ],
       [
         "74",
@@ -172,59 +172,59 @@
       ],
       [
         "75",
-        550
+        548
       ],
       [
         "76",
-        656
+        653
       ],
       [
         "77",
-        654
+        652
       ],
       [
         "78",
-        832
+        828
       ],
       [
         "79",
-        669
+        664
       ],
       [
         "80",
-        1401
+        1389
       ],
       [
         "81",
-        852
+        849
       ],
       [
         "82",
-        1066
+        1061
       ],
       [
         "83",
-        748
+        740
       ],
       [
         "84",
-        758
+        750
       ],
       [
         "85",
-        736
+        722
       ],
       [
         "86",
-        572
+        565
       ],
       [
         "87",
-        400
+        396
       ],
       [
         "88",
-        378
+        375
       ],
       [
         "89",
@@ -240,7 +240,7 @@
       ],
       [
         "92",
-        62
+        61
       ],
       [
         "93",
@@ -248,7 +248,7 @@
       ],
       [
         "94",
-        19
+        17
       ],
       [
         "95",
@@ -272,119 +272,6 @@
       ]
     ],
     "exempel": [
-      {
-        "id": "OeOsLtalCS",
-        "metadata": {
-          "size": "PANTS-INCH-33",
-          "pantsLength": "32",
-          "season": [
-            "Vår",
-            "Höst"
-          ],
-          "color": [
-            "Grön"
-          ],
-          "brand": "G-Star Raw",
-          "model": "Alpine Pkt Modular",
-          "demography": "Man",
-          "pattern": "Enfärgat",
-          "countryOfOrigin": "CN",
-          "pantsFit": "Relaxed",
-          "type": "Cargobyxor",
-          "condition": "Mycket bra",
-          "productCode": "D18964-C183-723",
-          "measurement": {
-            "waistInCm": 84
-          },
-          "details": [
-            "Fickor",
-            "Dragkedjor"
-          ]
-        }
-      },
-      {
-        "id": "vsZoCyT8O5",
-        "metadata": {
-          "size": "PANTS-INCH-33",
-          "defects": [
-            {
-              "id": "2391515051",
-              "type": "Slitet",
-              "location": "Knä/Knän",
-              "category": "Defekt"
-            }
-          ],
-          "color": [
-            "Blå"
-          ],
-          "fabric": "Denim",
-          "material": [
-            "Bomull"
-          ],
-          "brand": "True Religion",
-          "demography": "Man",
-          "pattern": "Enfärgat",
-          "countryOfOrigin": "US",
-          "type": "Jeans",
-          "condition": "Acceptabelt",
-          "measurement": {
-            "waistInCm": 92,
-            "innerLegLengthInCm": 86
-          },
-          "details": [
-            "Knappar",
-            "Fickor"
-          ]
-        }
-      },
-      {
-        "id": "haDHMa30Ld",
-        "metadata": {
-          "size": "PANTS-INCH-33",
-          "color": [
-            "Blå"
-          ],
-          "fabric": "Denim",
-          "material": [
-            "Bomull",
-            "Skinn"
-          ],
-          "brand": "Momotaro",
-          "demography": "Man",
-          "pattern": "Enfärgat",
-          "type": "Jeans",
-          "condition": "Mycket bra",
-          "measurement": {
-            "waistInCm": 82,
-            "innerLegLengthInCm": 90
-          }
-        }
-      },
-      {
-        "id": "wjMf8oFLf5",
-        "metadata": {
-          "size": "PANTS-INCH-33",
-          "color": [
-            "Blå"
-          ],
-          "fabric": "Denim",
-          "material": [
-            "Bomull",
-            "Elastan"
-          ],
-          "brand": "Arket",
-          "demography": "Man",
-          "pattern": "Enfärgat",
-          "countryOfOrigin": "TR",
-          "type": "Jeans",
-          "condition": "Mycket bra",
-          "productCode": "1230532",
-          "measurement": {
-            "waistInCm": 84,
-            "innerLegLengthInCm": 80
-          }
-        }
-      },
       {
         "id": "S7lZXRbViC",
         "metadata": {
@@ -414,6 +301,131 @@
             "Knappar",
             "Fickor"
           ]
+        }
+      },
+      {
+        "id": "AVF6Rx7Na2",
+        "metadata": {
+          "size": "PANTS-INCH-33",
+          "defects": [
+            {
+              "id": "2171515911",
+              "type": "Lite smutsig",
+              "location": "Nedre kant",
+              "category": "Tecken på användning"
+            },
+            {
+              "id": "4683013292",
+              "type": "Lagning",
+              "location": "Gren",
+              "category": "Alteration"
+            }
+          ],
+          "pantsLength": "34",
+          "color": [
+            "Blå"
+          ],
+          "fabric": "Denim",
+          "material": [
+            "Bomull",
+            "Elastan"
+          ],
+          "brand": "Nudie Jeans",
+          "model": "Average Joe",
+          "demography": "Man",
+          "pattern": "Enfärgat",
+          "type": "Jeans",
+          "condition": "Mycket bra",
+          "productCode": "NJ2722",
+          "measurement": {
+            "waistInCm": 80,
+            "innerLegLengthInCm": 81
+          },
+          "details": [
+            "Knappar",
+            "Fickor"
+          ]
+        }
+      },
+      {
+        "id": "wjMf8oFLf5",
+        "metadata": {
+          "size": "PANTS-INCH-33",
+          "color": [
+            "Blå"
+          ],
+          "fabric": "Denim",
+          "material": [
+            "Bomull",
+            "Elastan"
+          ],
+          "brand": "Arket",
+          "demography": "Man",
+          "pattern": "Enfärgat",
+          "countryOfOrigin": "TR",
+          "type": "Jeans",
+          "condition": "Mycket bra",
+          "productCode": "1230532",
+          "measurement": {
+            "waistInCm": 84,
+            "innerLegLengthInCm": 80
+          }
+        }
+      },
+      {
+        "id": "N10q1xngcZ",
+        "metadata": {
+          "size": "PANTS-INCH-33",
+          "pantsLength": "32",
+          "color": [
+            "Blå"
+          ],
+          "brand": "Levi Strauss & Co",
+          "model": "517",
+          "demography": "Man",
+          "pattern": "Enfärgat",
+          "type": "Jeans",
+          "condition": "Bra",
+          "measurement": {
+            "waistInCm": 82,
+            "innerLegLengthInCm": 75
+          }
+        }
+      },
+      {
+        "id": "MwL888OikI",
+        "metadata": {
+          "size": "PANTS-INCH-33",
+          "defects": [
+            {
+              "id": "1244431405",
+              "type": "Liten trasig söm",
+              "location": "Sida",
+              "category": "Tecken på användning"
+            },
+            {
+              "id": "4163733489",
+              "type": "Insydd",
+              "location": "Ben",
+              "category": "Alteration"
+            }
+          ],
+          "pantsLength": "32",
+          "color": [
+            "Blå"
+          ],
+          "fabric": "Denim",
+          "material": [
+            "Bomull"
+          ],
+          "brand": "Indigofera",
+          "demography": "Man",
+          "type": "Jeans",
+          "condition": "Bra",
+          "measurement": {
+            "waistInCm": 86,
+            "innerLegLengthInCm": 71
+          }
         }
       }
     ]
