@@ -1,5 +1,5 @@
 {
-  "kord": "2026-12-25T13:44:58.361Z",
+  "kord": "2026-12-26T13:00:42.485Z",
   "prisfallExempel": [
     {
       "id": "kyfMFL0SwA",
@@ -48,7 +48,7 @@
     "storlekstext": [
       [
         "PANTS-INCH-33",
-        21259
+        21128
       ]
     ],
     "byxlangd": [
@@ -66,7 +66,7 @@
       ],
       [
         "28",
-        25
+        24
       ],
       [
         "29",
@@ -74,23 +74,23 @@
       ],
       [
         "30",
-        1929
+        1917
       ],
       [
         "31",
-        24
+        23
       ],
       [
         "32",
-        7530
+        7484
       ],
       [
         "33",
-        68
+        67
       ],
       [
         "34",
-        4537
+        4500
       ],
       [
         "35",
@@ -98,7 +98,7 @@
       ],
       [
         "36",
-        462
+        459
       ],
       [
         "38",
@@ -136,7 +136,7 @@
       ],
       [
         "66",
-        36
+        35
       ],
       [
         "67",
@@ -144,7 +144,7 @@
       ],
       [
         "68",
-        83
+        82
       ],
       [
         "69",
@@ -152,79 +152,79 @@
       ],
       [
         "70",
-        162
+        159
       ],
       [
         "71",
-        161
+        159
       ],
       [
         "72",
-        210
+        208
       ],
       [
         "73",
-        266
+        264
       ],
       [
         "74",
-        407
+        404
       ],
       [
         "75",
-        548
+        544
       ],
       [
         "76",
-        653
+        649
       ],
       [
         "77",
-        652
+        644
       ],
       [
         "78",
-        828
+        824
       ],
       [
         "79",
-        664
+        661
       ],
       [
         "80",
-        1389
+        1375
       ],
       [
         "81",
-        849
+        845
       ],
       [
         "82",
-        1061
+        1058
       ],
       [
         "83",
-        740
+        729
       ],
       [
         "84",
-        750
+        745
       ],
       [
         "85",
-        722
+        715
       ],
       [
         "86",
-        565
+        559
       ],
       [
         "87",
-        396
+        391
       ],
       [
         "88",
-        375
+        374
       ],
       [
         "89",
@@ -272,6 +272,112 @@
       ]
     ],
     "exempel": [
+      {
+        "id": "MwL888OikI",
+        "metadata": {
+          "size": "PANTS-INCH-33",
+          "defects": [
+            {
+              "id": "1244431405",
+              "type": "Liten trasig söm",
+              "location": "Sida",
+              "category": "Tecken på användning"
+            },
+            {
+              "id": "4163733489",
+              "type": "Insydd",
+              "location": "Ben",
+              "category": "Alteration"
+            }
+          ],
+          "pantsLength": "32",
+          "color": [
+            "Blå"
+          ],
+          "fabric": "Denim",
+          "material": [
+            "Bomull"
+          ],
+          "brand": "Indigofera",
+          "demography": "Man",
+          "type": "Jeans",
+          "condition": "Bra",
+          "measurement": {
+            "waistInCm": 86,
+            "innerLegLengthInCm": 71
+          }
+        }
+      },
+      {
+        "id": "kyTrGYnCgm",
+        "metadata": {
+          "size": "PANTS-INCH-33",
+          "defects": [
+            {
+              "type": "Lätt färgförlust",
+              "location": "Hela varan",
+              "id": "2906635322",
+              "category": "Tecken på användning"
+            }
+          ],
+          "pantsLength": "36",
+          "color": [
+            "Blå"
+          ],
+          "fabric": "Denim",
+          "material": [
+            "Bomull",
+            "Elastan"
+          ],
+          "brand": "Wrangler",
+          "model": "Texas Stretch",
+          "demography": "Man",
+          "pattern": "Enfärgat",
+          "countryOfOrigin": "TR",
+          "type": "Jeans",
+          "condition": "Bra",
+          "productCode": "W121FX023",
+          "measurement": {
+            "waistInCm": 88,
+            "innerLegLengthInCm": 91
+          },
+          "details": [
+            "Knappar",
+            "Fickor",
+            "Dragkedjestängning"
+          ]
+        }
+      },
+      {
+        "id": "4mazH1Gir0",
+        "metadata": {
+          "size": "PANTS-INCH-33",
+          "defects": [
+            {
+              "id": "4109202548",
+              "type": "Fläck",
+              "location": "Baksida",
+              "category": "Defekt"
+            }
+          ],
+          "color": [
+            "Svart"
+          ],
+          "fabric": "Denim",
+          "material": [
+            "Bomull"
+          ],
+          "brand": "Iron Heart",
+          "demography": "Man",
+          "pattern": "Enfärgat",
+          "type": "Jeans",
+          "condition": "Acceptabelt",
+          "measurement": {
+            "waistInCm": 80,
+            "innerLegLengthInCm": 87
+          }
+        }
+      },
       {
         "id": "S7lZXRbViC",
         "metadata": {
@@ -345,87 +451,6 @@
             "Knappar",
             "Fickor"
           ]
-        }
-      },
-      {
-        "id": "wjMf8oFLf5",
-        "metadata": {
-          "size": "PANTS-INCH-33",
-          "color": [
-            "Blå"
-          ],
-          "fabric": "Denim",
-          "material": [
-            "Bomull",
-            "Elastan"
-          ],
-          "brand": "Arket",
-          "demography": "Man",
-          "pattern": "Enfärgat",
-          "countryOfOrigin": "TR",
-          "type": "Jeans",
-          "condition": "Mycket bra",
-          "productCode": "1230532",
-          "measurement": {
-            "waistInCm": 84,
-            "innerLegLengthInCm": 80
-          }
-        }
-      },
-      {
-        "id": "N10q1xngcZ",
-        "metadata": {
-          "size": "PANTS-INCH-33",
-          "pantsLength": "32",
-          "color": [
-            "Blå"
-          ],
-          "brand": "Levi Strauss & Co",
-          "model": "517",
-          "demography": "Man",
-          "pattern": "Enfärgat",
-          "type": "Jeans",
-          "condition": "Bra",
-          "measurement": {
-            "waistInCm": 82,
-            "innerLegLengthInCm": 75
-          }
-        }
-      },
-      {
-        "id": "MwL888OikI",
-        "metadata": {
-          "size": "PANTS-INCH-33",
-          "defects": [
-            {
-              "id": "1244431405",
-              "type": "Liten trasig söm",
-              "location": "Sida",
-              "category": "Tecken på användning"
-            },
-            {
-              "id": "4163733489",
-              "type": "Insydd",
-              "location": "Ben",
-              "category": "Alteration"
-            }
-          ],
-          "pantsLength": "32",
-          "color": [
-            "Blå"
-          ],
-          "fabric": "Denim",
-          "material": [
-            "Bomull"
-          ],
-          "brand": "Indigofera",
-          "demography": "Man",
-          "type": "Jeans",
-          "condition": "Bra",
-          "measurement": {
-            "waistInCm": 86,
-            "innerLegLengthInCm": 71
-          }
         }
       }
     ]
