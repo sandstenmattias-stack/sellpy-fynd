@@ -1,5 +1,5 @@
 {
-  "kord": "2026-12-27T13:14:54.007Z",
+  "kord": "2026-12-28T16:37:52.237Z",
   "prisfallExempel": [
     {
       "id": "kyfMFL0SwA",
@@ -48,7 +48,7 @@
     "storlekstext": [
       [
         "PANTS-INCH-33",
-        20942
+        20790
       ]
     ],
     "byxlangd": [
@@ -74,15 +74,15 @@
       ],
       [
         "30",
-        1902
+        1898
       ],
       [
         "31",
-        23
+        22
       ],
       [
         "32",
-        7406
+        7345
       ],
       [
         "33",
@@ -90,7 +90,7 @@
       ],
       [
         "34",
-        4458
+        4394
       ],
       [
         "35",
@@ -112,7 +112,7 @@
     "innerbenCm": [
       [
         "45",
-        5
+        4
       ],
       [
         "61",
@@ -123,12 +123,8 @@
         6
       ],
       [
-        "63",
-        4
-      ],
-      [
         "64",
-        18
+        17
       ],
       [
         "65",
@@ -140,11 +136,11 @@
       ],
       [
         "67",
-        35
+        34
       ],
       [
         "68",
-        82
+        81
       ],
       [
         "69",
@@ -156,27 +152,27 @@
       ],
       [
         "71",
-        158
+        157
       ],
       [
         "72",
-        205
+        202
       ],
       [
         "73",
-        264
+        259
       ],
       [
         "74",
-        403
+        399
       ],
       [
         "75",
-        540
+        537
       ],
       [
         "76",
-        641
+        633
       ],
       [
         "77",
@@ -184,55 +180,55 @@
       ],
       [
         "78",
-        820
+        819
       ],
       [
         "79",
-        655
+        654
       ],
       [
         "80",
-        1363
+        1350
       ],
       [
         "81",
-        835
+        827
       ],
       [
         "82",
-        1041
+        1030
       ],
       [
         "83",
-        724
+        717
       ],
       [
         "84",
-        735
+        728
       ],
       [
         "85",
-        702
+        700
       ],
       [
         "86",
-        554
+        545
       ],
       [
         "87",
-        389
+        383
       ],
       [
         "88",
-        372
+        367
       ],
       [
         "89",
-        170
+        168
       ],
       [
         "90",
-        170
+        169
       ],
       [
         "91",
@@ -240,11 +236,11 @@
       ],
       [
         "92",
-        61
+        62
       ],
       [
         "93",
-        26
+        25
       ],
       [
         "94",
@@ -257,6 +253,10 @@
       [
         "96",
         12
+      ],
+      [
+        "97",
+        4
       ],
       [
         "76.5",
@@ -273,7 +273,7 @@
     ],
     "exempel": [
       {
-        "id": "r12sBYa6qD",
+        "id": "qIOSTQdQoD",
         "metadata": {
           "size": "PANTS-INCH-33",
           "pantsLength": "34",
@@ -282,39 +282,25 @@
           ],
           "fabric": "Denim",
           "material": [
-            "Ekologisk bomull"
+            "Bomull",
+            "Elastan"
           ],
-          "brand": "Nudie Jeans",
+          "brand": "Levi Strauss & Co",
+          "model": "505",
           "demography": "Man",
           "pattern": "Enfärgat",
+          "countryOfOrigin": "ID",
           "type": "Jeans",
-          "condition": "Mycket bra",
+          "condition": "Nytt",
           "measurement": {
-            "waistInCm": 80,
-            "innerLegLengthInCm": 80
-          }
-        }
-      },
-      {
-        "id": "a6AqlOcvmw",
-        "metadata": {
-          "size": "PANTS-INCH-33",
-          "color": [
-            "Blå"
-          ],
-          "fabric": "Denim",
-          "material": [
-            "Bomull"
-          ],
-          "brand": "Dolce & Gabbana",
-          "demography": "Man",
-          "pattern": "Enfärgat",
-          "type": "Jeans",
-          "condition": "Mycket bra",
-          "measurement": {
-            "waistInCm": 88,
-            "innerLegLengthInCm": 90
-          }
+            "waistInCm": 86,
+            "innerLegLengthInCm": 87
+          },
+          "details": [
+            "Knappar",
+            "Fickor",
+            "Dragkedjestängning"
+          ]
         }
       },
       {
@@ -358,70 +344,78 @@
         }
       },
       {
-        "id": "MwL888OikI",
+        "id": "4mazH1Gir0",
         "metadata": {
           "size": "PANTS-INCH-33",
           "defects": [
             {
-              "id": "1244431405",
-              "type": "Liten trasig söm",
-              "location": "Sida",
-              "category": "Tecken på användning"
-            },
-            {
-              "id": "4163733489",
-              "type": "Insydd",
-              "location": "Ben",
-              "category": "Alteration"
+              "id": "4109202548",
+              "type": "Fläck",
+              "location": "Baksida",
+              "category": "Defekt"
             }
           ],
-          "pantsLength": "32",
           "color": [
-            "Blå"
+            "Svart"
           ],
           "fabric": "Denim",
           "material": [
             "Bomull"
           ],
-          "brand": "Indigofera",
+          "brand": "Iron Heart",
           "demography": "Man",
+          "pattern": "Enfärgat",
           "type": "Jeans",
-          "condition": "Bra",
+          "condition": "Acceptabelt",
           "measurement": {
-            "waistInCm": 86,
-            "innerLegLengthInCm": 71
+            "waistInCm": 80,
+            "innerLegLengthInCm": 87
           }
         }
       },
       {
-        "id": "S7lZXRbViC",
+        "id": "wjMf8oFLf5",
         "metadata": {
           "size": "PANTS-INCH-33",
-          "season": [
-            "Höst",
-            "Vinter"
-          ],
           "color": [
-            "Grön"
+            "Blå"
           ],
-          "fabric": "Manchester",
+          "fabric": "Denim",
           "material": [
             "Bomull",
-            "Polyester"
+            "Elastan"
           ],
-          "brand": "Diesel",
+          "brand": "Arket",
           "demography": "Man",
           "pattern": "Enfärgat",
-          "countryOfOrigin": "MA",
-          "type": "Manchesterbyxor",
+          "countryOfOrigin": "TR",
+          "type": "Jeans",
           "condition": "Mycket bra",
+          "productCode": "1230532",
           "measurement": {
-            "waistInCm": 76
-          },
-          "details": [
-            "Knappar",
-            "Fickor"
-          ]
+            "waistInCm": 84,
+            "innerLegLengthInCm": 80
+          }
+        }
+      },
+      {
+        "id": "KOWFnWn9fM",
+        "metadata": {
+          "size": "PANTS-INCH-33",
+          "color": [
+            "Brun"
+          ],
+          "material": [
+            "Bomull"
+          ],
+          "brand": "Alpha Industries",
+          "demography": "Unisex (Vuxen)",
+          "pattern": "Enfärgat",
+          "type": "Cargobyxor",
+          "condition": "Nytt",
+          "measurement": {
+            "waistInCm": 82
+          }
         }
       }
     ]
