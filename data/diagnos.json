@@ -1,18 +1,46 @@
 {
-  "kord": "2026-12-29T14:59:27.453Z",
+  "kord": "2026-12-30T14:17:51.032Z",
   "prisfallExempel": [
     {
-      "id": "TmNr15FhlE",
+      "id": "7JZ4BES0Mz",
       "pricing": {
-        "amount": 170,
+        "amount": 80,
         "currency": "SEK"
       },
       "priceDrop_SE": {
         "oldPrice": {
-          "amount": 23000,
+          "amount": 8500,
           "currency": "SEK"
         },
-        "showUntil": 1798633485325
+        "showUntil": 1798647720121
+      }
+    },
+    {
+      "id": "kyfMFL0SwA",
+      "pricing": {
+        "amount": 80,
+        "currency": "SEK"
+      },
+      "priceDrop_SE": {
+        "oldPrice": {
+          "amount": 8500,
+          "currency": "SEK"
+        },
+        "showUntil": 1798166613949
+      }
+    },
+    {
+      "id": "pbChB7GcBW",
+      "pricing": {
+        "amount": 85,
+        "currency": "SEK"
+      },
+      "priceDrop_SE": {
+        "oldPrice": {
+          "amount": 9000,
+          "currency": "SEK"
+        },
+        "showUntil": 1798617439896
       }
     }
   ],
@@ -20,7 +48,7 @@
     "storlekstext": [
       [
         "PANTS-INCH-33",
-        20785
+        20834
       ]
     ],
     "byxlangd": [
@@ -38,7 +66,7 @@
       ],
       [
         "28",
-        23
+        22
       ],
       [
         "29",
@@ -46,7 +74,7 @@
       ],
       [
         "30",
-        1897
+        1906
       ],
       [
         "31",
@@ -54,15 +82,15 @@
       ],
       [
         "32",
-        7341
+        7345
       ],
       [
         "33",
-        67
+        68
       ],
       [
         "34",
-        4388
+        4382
       ],
       [
         "35",
@@ -70,7 +98,7 @@
       ],
       [
         "36",
-        445
+        454
       ],
       [
         "38",
@@ -100,11 +128,11 @@
       ],
       [
         "65",
-        34
+        35
       ],
       [
         "66",
-        36
+        37
       ],
       [
         "67",
@@ -116,35 +144,35 @@
       ],
       [
         "69",
-        55
+        56
       ],
       [
         "70",
-        159
+        160
       ],
       [
         "71",
-        158
+        160
       ],
       [
         "72",
-        202
+        205
       ],
       [
         "73",
-        258
+        255
       ],
       [
         "74",
-        394
+        392
       ],
       [
         "75",
-        543
+        547
       ],
       [
         "76",
-        633
+        631
       ],
       [
         "77",
@@ -156,11 +184,11 @@
       ],
       [
         "79",
-        662
+        665
       ],
       [
         "80",
-        1356
+        1365
       ],
       [
         "81",
@@ -168,15 +196,15 @@
       ],
       [
         "82",
-        1030
+        1037
       ],
       [
         "83",
-        719
+        721
       ],
       [
         "84",
-        726
+        728
       ],
       [
         "85",
@@ -184,27 +212,27 @@
       ],
       [
         "86",
-        543
+        541
       ],
       [
         "87",
-        383
+        379
       ],
       [
         "88",
-        366
+        367
       ],
       [
         "89",
-        170
+        173
       ],
       [
         "90",
-        169
+        170
       ],
       [
         "91",
-        61
+        63
       ],
       [
         "92",
@@ -212,7 +240,7 @@
       ],
       [
         "93",
-        24
+        23
       ],
       [
         "94",
@@ -220,7 +248,7 @@
       ],
       [
         "95",
-        15
+        16
       ],
       [
         "96",
@@ -268,34 +296,45 @@
         }
       },
       {
-        "id": "qIOSTQdQoD",
+        "id": "CS3K9R3IWo",
         "metadata": {
           "size": "PANTS-INCH-33",
-          "pantsLength": "34",
+          "defects": [
+            {
+              "type": "Avklippt",
+              "location": "Ben",
+              "id": "3020386256",
+              "category": "Alteration"
+            },
+            {
+              "type": "Liten del saknas",
+              "location": "Baksida",
+              "id": "3509962267",
+              "category": "Tecken på användning"
+            }
+          ],
+          "season": [
+            "Vår",
+            "Sommar"
+          ],
           "color": [
             "Blå"
           ],
           "fabric": "Denim",
           "material": [
-            "Bomull",
-            "Elastan"
+            "Bomull"
           ],
-          "brand": "Levi Strauss & Co",
-          "model": "505",
+          "brand": "Rock Revival",
+          "model": "Anthony",
           "demography": "Man",
-          "pattern": "Enfärgat",
-          "countryOfOrigin": "ID",
-          "type": "Jeans",
-          "condition": "Nytt",
+          "pattern": "Övrigt",
+          "countryOfOrigin": "CN",
+          "type": "Jeansshorts",
+          "condition": "Acceptabelt",
+          "productCode": "RRJ8628-4",
           "measurement": {
-            "waistInCm": 86,
-            "innerLegLengthInCm": 87
-          },
-          "details": [
-            "Knappar",
-            "Fickor",
-            "Dragkedjestängning"
-          ]
+            "waistInCm": 96
+          }
         }
       },
       {
@@ -354,30 +393,45 @@
         }
       },
       {
-        "id": "7Pf0xEkI3n",
+        "id": "oekHbiScp6",
         "metadata": {
           "size": "PANTS-INCH-33",
-          "pantsLength": "34",
+          "defects": [
+            {
+              "type": "Färgförlust",
+              "location": "Hela varan",
+              "id": "4201187493",
+              "category": "Defekt"
+            }
+          ],
+          "pantsLength": "32",
           "color": [
-            "Blå"
+            "Svart"
           ],
-          "fabric": "Denim",
           "material": [
-            "Bomull"
+            "Bomull",
+            "Elastan",
+            "Polyamid",
+            "Polyester"
           ],
-          "brand": "Weekday",
+          "brand": "Snickers Workwear",
+          "model": "6904",
           "demography": "Man",
-          "pattern": "Randig",
-          "countryOfOrigin": "BD",
-          "type": "Jeans",
-          "condition": "Mycket bra",
-          "productCode": "0970127",
+          "pattern": "Enfärgat",
+          "type": "Arbetsshorts",
+          "condition": "Acceptabelt",
+          "productCode": "6904",
           "measurement": {
-            "waistInCm": 94,
-            "innerLegLengthInCm": 82
+            "waistInCm": 142
           },
+          "season": [
+            "Vår",
+            "Sommar"
+          ],
           "details": [
-            "Fickor"
+            "Fickor",
+            "Dragkedjor",
+            "Spännstängning"
           ]
         }
       }
