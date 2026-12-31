@@ -1,5 +1,5 @@
 {
-  "kord": "2026-12-30T14:17:51.032Z",
+  "kord": "2026-12-31T14:30:31.995Z",
   "prisfallExempel": [
     {
       "id": "7JZ4BES0Mz",
@@ -48,7 +48,7 @@
     "storlekstext": [
       [
         "PANTS-INCH-33",
-        20834
+        20855
       ]
     ],
     "byxlangd": [
@@ -74,7 +74,7 @@
       ],
       [
         "30",
-        1906
+        1907
       ],
       [
         "31",
@@ -82,7 +82,7 @@
       ],
       [
         "32",
-        7345
+        7355
       ],
       [
         "33",
@@ -90,7 +90,7 @@
       ],
       [
         "34",
-        4382
+        4381
       ],
       [
         "35",
@@ -98,7 +98,7 @@
       ],
       [
         "36",
-        454
+        452
       ],
       [
         "38",
@@ -132,7 +132,7 @@
       ],
       [
         "66",
-        37
+        38
       ],
       [
         "67",
@@ -140,7 +140,7 @@
       ],
       [
         "68",
-        81
+        80
       ],
       [
         "69",
@@ -148,19 +148,19 @@
       ],
       [
         "70",
-        160
+        159
       ],
       [
         "71",
-        160
+        159
       ],
       [
         "72",
-        205
+        208
       ],
       [
         "73",
-        255
+        256
       ],
       [
         "74",
@@ -168,19 +168,19 @@
       ],
       [
         "75",
-        547
+        553
       ],
       [
         "76",
-        631
+        630
       ],
       [
         "77",
-        634
+        628
       ],
       [
         "78",
-        814
+        816
       ],
       [
         "79",
@@ -192,47 +192,47 @@
       ],
       [
         "81",
-        827
+        832
       ],
       [
         "82",
-        1037
+        1039
       ],
       [
         "83",
-        721
+        726
       ],
       [
         "84",
-        728
+        729
       ],
       [
         "85",
-        700
+        704
       ],
       [
         "86",
-        541
+        538
       ],
       [
         "87",
-        379
+        382
       ],
       [
         "88",
-        367
+        363
       ],
       [
         "89",
-        173
+        174
       ],
       [
         "90",
-        170
+        171
       ],
       [
         "91",
-        63
+        64
       ],
       [
         "92",
@@ -296,44 +296,22 @@
         }
       },
       {
-        "id": "CS3K9R3IWo",
+        "id": "N10q1xngcZ",
         "metadata": {
           "size": "PANTS-INCH-33",
-          "defects": [
-            {
-              "type": "Avklippt",
-              "location": "Ben",
-              "id": "3020386256",
-              "category": "Alteration"
-            },
-            {
-              "type": "Liten del saknas",
-              "location": "Baksida",
-              "id": "3509962267",
-              "category": "Tecken på användning"
-            }
-          ],
-          "season": [
-            "Vår",
-            "Sommar"
-          ],
+          "pantsLength": "32",
           "color": [
             "Blå"
           ],
-          "fabric": "Denim",
-          "material": [
-            "Bomull"
-          ],
-          "brand": "Rock Revival",
-          "model": "Anthony",
+          "brand": "Levi Strauss & Co",
+          "model": "517",
           "demography": "Man",
-          "pattern": "Övrigt",
-          "countryOfOrigin": "CN",
-          "type": "Jeansshorts",
-          "condition": "Acceptabelt",
-          "productCode": "RRJ8628-4",
+          "pattern": "Enfärgat",
+          "type": "Jeans",
+          "condition": "Bra",
           "measurement": {
-            "waistInCm": 96
+            "waistInCm": 82,
+            "innerLegLengthInCm": 75
           }
         }
       },
