@@ -1,5 +1,5 @@
 {
-  "kord": "2026-12-31T14:30:31.995Z",
+  "kord": "2027-01-01T14:56:43.505Z",
   "prisfallExempel": [
     {
       "id": "7JZ4BES0Mz",
@@ -18,15 +18,15 @@
     {
       "id": "kyfMFL0SwA",
       "pricing": {
-        "amount": 80,
+        "amount": 75,
         "currency": "SEK"
       },
       "priceDrop_SE": {
         "oldPrice": {
-          "amount": 8500,
+          "amount": 8000,
           "currency": "SEK"
         },
-        "showUntil": 1798166613949
+        "showUntil": 1798879051618
       }
     },
     {
@@ -48,7 +48,7 @@
     "storlekstext": [
       [
         "PANTS-INCH-33",
-        20855
+        20770
       ]
     ],
     "byxlangd": [
@@ -74,7 +74,7 @@
       ],
       [
         "30",
-        1907
+        1906
       ],
       [
         "31",
@@ -82,7 +82,7 @@
       ],
       [
         "32",
-        7355
+        7327
       ],
       [
         "33",
@@ -90,7 +90,7 @@
       ],
       [
         "34",
-        4381
+        4347
       ],
       [
         "35",
@@ -98,7 +98,7 @@
       ],
       [
         "36",
-        452
+        449
       ],
       [
         "38",
@@ -136,7 +136,7 @@
       ],
       [
         "67",
-        34
+        33
       ],
       [
         "68",
@@ -148,11 +148,11 @@
       ],
       [
         "70",
-        159
+        158
       ],
       [
         "71",
-        159
+        158
       ],
       [
         "72",
@@ -160,15 +160,15 @@
       ],
       [
         "73",
-        256
+        254
       ],
       [
         "74",
-        392
+        391
       ],
       [
         "75",
-        553
+        549
       ],
       [
         "76",
@@ -176,59 +176,59 @@
       ],
       [
         "77",
-        628
+        624
       ],
       [
         "78",
-        816
+        814
       ],
       [
         "79",
-        665
+        664
       ],
       [
         "80",
-        1365
+        1362
       ],
       [
         "81",
-        832
+        831
       ],
       [
         "82",
-        1039
+        1033
       ],
       [
         "83",
-        726
+        723
       ],
       [
         "84",
-        729
+        724
       ],
       [
         "85",
-        704
+        695
       ],
       [
         "86",
-        538
+        535
       ],
       [
         "87",
-        382
+        379
       ],
       [
         "88",
-        363
+        361
       ],
       [
         "89",
-        174
+        171
       ],
       [
         "90",
-        171
+        169
       ],
       [
         "91",
@@ -273,6 +273,33 @@
     ],
     "exempel": [
       {
+        "id": "YI5IEwIL6E",
+        "metadata": {
+          "size": "PANTS-INCH-33",
+          "pantsLength": "30",
+          "color": [
+            "Blå"
+          ],
+          "fabric": "Denim",
+          "material": [
+            "Bomull",
+            "Elastan"
+          ],
+          "brand": "Nudie Jeans",
+          "model": "Grim Tim",
+          "demography": "Man",
+          "pattern": "Enfärgat",
+          "countryOfOrigin": "IT",
+          "type": "Jeans",
+          "condition": "Nytt",
+          "productCode": "112223",
+          "measurement": {
+            "waistInCm": 88,
+            "innerLegLengthInCm": 79
+          }
+        }
+      },
+      {
         "id": "QdDgAa6eft",
         "metadata": {
           "size": "PANTS-INCH-33",
@@ -293,6 +320,37 @@
           "measurement": {
             "waistInCm": 84
           }
+        }
+      },
+      {
+        "id": "qIOSTQdQoD",
+        "metadata": {
+          "size": "PANTS-INCH-33",
+          "pantsLength": "34",
+          "color": [
+            "Blå"
+          ],
+          "fabric": "Denim",
+          "material": [
+            "Bomull",
+            "Elastan"
+          ],
+          "brand": "Levi Strauss & Co",
+          "model": "505",
+          "demography": "Man",
+          "pattern": "Enfärgat",
+          "countryOfOrigin": "ID",
+          "type": "Jeans",
+          "condition": "Nytt",
+          "measurement": {
+            "waistInCm": 86,
+            "innerLegLengthInCm": 87
+          },
+          "details": [
+            "Knappar",
+            "Fickor",
+            "Dragkedjestängning"
+          ]
         }
       },
       {
@@ -343,74 +401,6 @@
             "waistInCm": 80,
             "innerLegLengthInCm": 87
           }
-        }
-      },
-      {
-        "id": "wjMf8oFLf5",
-        "metadata": {
-          "size": "PANTS-INCH-33",
-          "color": [
-            "Blå"
-          ],
-          "fabric": "Denim",
-          "material": [
-            "Bomull",
-            "Elastan"
-          ],
-          "brand": "Arket",
-          "demography": "Man",
-          "pattern": "Enfärgat",
-          "countryOfOrigin": "TR",
-          "type": "Jeans",
-          "condition": "Mycket bra",
-          "productCode": "1230532",
-          "measurement": {
-            "waistInCm": 84,
-            "innerLegLengthInCm": 80
-          }
-        }
-      },
-      {
-        "id": "oekHbiScp6",
-        "metadata": {
-          "size": "PANTS-INCH-33",
-          "defects": [
-            {
-              "type": "Färgförlust",
-              "location": "Hela varan",
-              "id": "4201187493",
-              "category": "Defekt"
-            }
-          ],
-          "pantsLength": "32",
-          "color": [
-            "Svart"
-          ],
-          "material": [
-            "Bomull",
-            "Elastan",
-            "Polyamid",
-            "Polyester"
-          ],
-          "brand": "Snickers Workwear",
-          "model": "6904",
-          "demography": "Man",
-          "pattern": "Enfärgat",
-          "type": "Arbetsshorts",
-          "condition": "Acceptabelt",
-          "productCode": "6904",
-          "measurement": {
-            "waistInCm": 142
-          },
-          "season": [
-            "Vår",
-            "Sommar"
-          ],
-          "details": [
-            "Fickor",
-            "Dragkedjor",
-            "Spännstängning"
-          ]
         }
       }
     ]
